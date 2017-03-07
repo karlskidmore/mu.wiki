@@ -1,4 +1,5 @@
-![Logo](https://github.com/stelligent/mu/wiki/img/mu.png) Welcome to the beta program for `mu`!  The goal of this program is to receive feedback from potential users of this tool before a GA release.  We need your _brutally honest_ thoughts, suggestions, and opinions...don't hold back!
+<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="50">
+Welcome to the beta program for `mu`!  The goal of this program is to receive feedback from potential users of this tool before a GA release.  We need your _brutally honest_ thoughts, suggestions, and opinions...don't hold back!
 
 ## What is "mu"?
 First, let's make sure you understand the problem that `mu` is trying to solve. Amazon ECS (EC2 Container Service) provides an excellent platform for deploying microservices as containers.  The challenge however is that there is a significant learning curve for microservice developers to deploy their applications in an efficient manner.  Specifically, they must learn to use CloudFormation to orchestrate the management of ECS, ECR, EC2, ELB, VPC, and IAM resources.  Additionally, tools like CodeBuild and CodePipeline must be mastered to create a continuous delivery pipeline for their microservices.
