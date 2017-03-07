@@ -42,6 +42,6 @@ Refer to the following for complete details on the configuration of `mu.yml` and
 We have a few options for getting us your feedback:
 
 * Join our gitter room and share your feedback publicly: [stelligent/mu](https://gitter.im/stelligent/mu).
-* Email feedback privately: [casey.lee@stelligent.com](mailto:casey.lee@stelligent.com)
+* Email feedback privately: [Casey Lee](mailto:casey.lee+mu@stelligent.com)
 * If you've identified a bug in **mu** or have a feature request, please [submit an issue](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md#issue) to our GitHub repo: [stelligent/mu](https://github.com/stelligent/mu/issues/new).
 * Feel free to submit a [Pull Request](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md#pr) with a proposed bug fixes and/or features!
