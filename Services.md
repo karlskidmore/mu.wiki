@@ -6,7 +6,7 @@ Services are first pushed to an ECR repository and then deployed to a specific e
 * **Target Group** - An ALB target group for the Service to reference and register containers in.
 * **Listener Rule** - A rule in the ALB listener from the environment to route specific URLs to the target group.
 
-![Service Diagram](docs/ms-architecture-2.png)
+![Service Diagram](https://github.com/stelligent/mu/wiki/img/ms-architecture-2.png)
 
 ## Configuration
 ```

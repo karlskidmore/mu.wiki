@@ -7,7 +7,7 @@ A pipeline can be created for each service that consists of the following steps:
 * **Acceptance** - Deploy to acceptance environment and run automated tests.
 * **Production** - Wait for manual approval, then deploy to production environment.
 
-<a href="docs/ms-pipeline-1.png"><img src="docs/ms-pipeline-1.png" width="110"></a>
+<a href="https://github.com/stelligent/mu/wiki/img/ms-pipeline-1.png"><img src="https://github.com/stelligent/mu/wiki/img/ms-pipeline-1.png" width="110"></a>
 
 
 ## Configuration
