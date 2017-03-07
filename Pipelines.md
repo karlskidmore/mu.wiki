@@ -47,23 +47,4 @@ service:
 > mu pipeline terminate [<service_name>]
 ```
 
-# Common flags
-```
-# Path to mu config
-> mu -c path/to/mu.yml ...
-
-# AWS region
-> mu -r us-west-2 ...
-
-# or via environment variable
-> AWS_REGION=us-west-2 mu ...
-
-# AWS profile
-> mu -p my-profile ...
-
-# or via environment variable
-> AWS_PROFILE=my-profie mu ...
-
-```
-
 

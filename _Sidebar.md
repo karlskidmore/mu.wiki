@@ -2,6 +2,7 @@
 * [Installation](Installation)
 * [Examples](Home#examples)
 * [Reference](Home#reference)
+ * [CLI](CLI-Usage)
  * [Environments](Environments)
  * [Services](Services)
  * [Pipelines](Pipelines)
