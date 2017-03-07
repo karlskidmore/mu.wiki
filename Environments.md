@@ -1,4 +1,3 @@
-# Environments
 Environments are defined to become a target for deploying services to.  Each environment is a CloudFormation stack consisting of the following resources:
 
 * **VPC** – To provide the network infrastructure to launch the ECS container instances into. Optionally, you can target an existing VPC.

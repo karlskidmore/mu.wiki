@@ -1,5 +1,3 @@
-# Installation
-
 To install the latest version to /usr/local/bin:
 
 ```bash

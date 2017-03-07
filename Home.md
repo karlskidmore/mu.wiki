@@ -1,1 +1,1 @@
-Please see the [README](https://github.com/stelligent/mu/blob/develop/README.md) to learn more about **mu**.
+Please see the [README](https://github.com/stelligent/mu/blob/develop/README.md) for an overview of **mu**.
