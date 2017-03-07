@@ -14,7 +14,7 @@ curl -s https://raw.githubusercontent.com/stelligent/mu/master/install.sh | sh
 ```
 
 # Examples
-Check out the [examples](https://github.com/stelligent/mu/wiki/Home#examples) to see common `mu.yml` configuration use cases:
+Check out the [examples](https://github.com/stelligent/mu/tree/develop/examples) to see common `mu.yml` configuration use cases:
 
 * **[Basic](https://github.com/stelligent/mu/examples/basic)** - Simple website with continuous delivery pipeline deploying to dev and prod environments
 * **[Test Automation](https://github.com/stelligent/mu/examples/pipeline-newman)** - Example of automating end-to-end testing via [Newman](https://github.com/postmanlabs/newman)
