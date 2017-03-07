@@ -6,7 +6,7 @@ Environments are defined to become a target for deploying services to.  Each env
 * **Auto Scaling Group** – To manage the ECS container instances that contain the compute resources for running the containers.  Auto scaling policies will be defined based on memory entitlements in the cluster.
 * **Application Load Balancer** – To provide load balancing for the microservices running in containers.
 
-![Environment Diagram](https://github.com/stelligent/mu/wiki/ms-architecture-1.png)
+![Environment Diagram](https://github.com/stelligent/mu/wiki/img/ms-architecture-1.png)
 
 ## Configuration
 ```
