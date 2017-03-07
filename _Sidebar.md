@@ -1,3 +1,3 @@
-* [Environments]
-* [Services]
-* [Pipelines]
+* (Environments)
+* (Services)
+* (Pipelines)
