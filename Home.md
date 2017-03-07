@@ -1,1 +1,1 @@
-Welcome to the mu wiki!
+Please see the [README](https://github.com/stelligent/mu/blob/develop/README.md) to learn more about **mu**.
