@@ -14,7 +14,7 @@ curl -s https://raw.githubusercontent.com/stelligent/mu/master/install.sh | sh
 ```
 
 # Examples
-Check out the [examples](https://github.com/stelligent/mu/wiki/Home#Examples) to see common `mu.yml` configuration use cases:
+Check out the [examples](https://github.com/stelligent/mu/wiki/Home#examples) to see common `mu.yml` configuration use cases:
 
 * **[Basic](https://github.com/stelligent/mu/examples/basic)** - Simple website with continuous delivery pipeline deploying to dev and prod environments
 * **[Test Automation](https://github.com/stelligent/mu/examples/pipeline-newman)** - Example of automating end-to-end testing via [Newman](https://github.com/postmanlabs/newman)
@@ -25,7 +25,7 @@ Check out the [examples](https://github.com/stelligent/mu/wiki/Home#Examples) to
 * **[Custom CloudFormation](https://github.com/stelligent/mu/examples/custom-cloudformation)** - Demonstration of adding custom AWS resources via CloudFormation
 
 # Reference
-Refer to the [wiki](https://github.com/stelligent/mu/wiki/Home#Reference) for complete details on the configuration of `mu.yml` and the cli usage:
+Refer to the [wiki](https://github.com/stelligent/mu/wiki/Home#reference) for complete details on the configuration of `mu.yml` and the cli usage:
 
 * **[Environments](https://github.com/stelligent/mu/wiki/Environments)** - managing VPCs, ECS clusters, container instances and ALBs
 * **[Services](https://github.com/stelligent/mu/wiki/Services)** - managing ECS service configuration

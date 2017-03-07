@@ -1,7 +1,7 @@
 
 * [Installation](Installation)
-* [Examples](Home#Examples)
-* [Reference](Home#Reference)
+* [Examples](Home#examples)
+* [Reference](Home#reference)
  * [Environments](Environments)
  * [Services](Services)
  * [Pipelines](Pipelines)
