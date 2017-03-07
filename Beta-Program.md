@@ -5,7 +5,7 @@ Welcome to the beta program for **mu**!  The goal of this program is to receive 
 ## What is "mu"?
 First, let's make sure you understand the problem that **mu** is trying to solve. Amazon ECS (EC2 Container Service) provides an excellent platform for deploying microservices as containers.  The challenge however is that there is a significant learning curve for microservice developers to deploy their applications in an efficient manner.  Specifically, they must learn to use CloudFormation to orchestrate the management of ECS, ECR, EC2, ELB, VPC, and IAM resources.  Additionally, tools like CodeBuild and CodePipeline must be mastered to create a continuous delivery pipeline for their microservices.
 
-To address these challenges, we will create a tool to simplify the declaration and administration of the AWS resources necessary to support microservices.  Similar to how the [Serverless Framework](https://serverless.com/) improved the developer experience of Lambda and API Gateway, this tool will make it easier for developers to use ECS as a microservices platform.
+To address these challenges, we created a tool to simplify the declaration and administration of the AWS resources necessary to support microservices.  Similar to how the [Serverless Framework](https://serverless.com/) improved the developer experience of Lambda and API Gateway, this tool will make it easier for developers to use ECS as a microservices platform.
 
 ## What do you want from me?
 We want you to evaluate **mu** and let us know your thoughts.  Here are some specific areas we could use your help:
@@ -42,5 +42,6 @@ Refer to the following for complete details on the configuration of `mu.yml` and
 We have a few options for getting us your feedback:
 
 * Join our gitter room and share your feedback publicly: [stelligent/mu](https://gitter.im/stelligent/mu).
-* Email feedback privately: [casey.lee@stelligent.com](casey.lee@stelligent.com)
-* If you've identified a bug in **mu** or have a feature request, please [submit an issue](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md#issue) to our GitHub repo: [stelligent/mu](https://github.com/stelligent/mu/issues/new).  Please also feel free to submit a [Pull Request](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md#pr) with a proposed implementation!
+* Email feedback privately: [casey.lee@stelligent.com](mailto:casey.lee@stelligent.com)
+* If you've identified a bug in **mu** or have a feature request, please [submit an issue](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md#issue) to our GitHub repo: [stelligent/mu](https://github.com/stelligent/mu/issues/new).
+* Feel free to submit a [Pull Request](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md#pr) with a proposed bug fixes and/or features!
