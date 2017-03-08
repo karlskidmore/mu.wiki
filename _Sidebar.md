@@ -7,4 +7,5 @@
  * [Services](Services)
  * [Pipelines](Pipelines)
  * [CLI](CLI-Usage)
+ * [Custom CloudFormation](Custom-CloudFormation)
 * [Contributing](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md)
