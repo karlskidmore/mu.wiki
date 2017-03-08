@@ -7,6 +7,11 @@ First, let's make sure you understand the problem that **mu** is trying to solve
 
 To address these challenges, we created a tool to simplify the declaration and administration of the AWS resources necessary to support microservices.  Similar to how the [Serverless Framework](https://serverless.com/) improved the developer experience of Lambda and API Gateway, this tool will make it easier for developers to use ECS as a microservices platform.
 
+Watch the 90 second demo below to see mu in action!
+
+![Demo](https://github.com/stelligent/mu/wiki/quickstart/mu-quickstart.gif)
+
+
 ## What do you want from me?
 We want you to evaluate **mu** and let us know your thoughts.  Here are some specific areas we could use your help:
 

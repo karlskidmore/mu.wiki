@@ -15,3 +15,8 @@ To also initialize the environments, run:
 ```
 mu init --env
 ```
+
+# Demo
+Watch the 90 second demo below to see mu in action!
+
+![Demo](https://github.com/stelligent/mu/wiki/quickstart/mu-quickstart.gif)

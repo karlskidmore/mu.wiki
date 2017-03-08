@@ -6,6 +6,11 @@ The `mu` tool uses CloudFormation stacks to manage all resources it creates.  Ad
 
 ![Architecture Diagram](https://github.com/stelligent/mu/wiki/img/ms-architecture-3.png)
 
+# Demo
+Watch the 90 second demo below to see mu in action!
+
+![Demo](https://github.com/stelligent/mu/wiki/quickstart/mu-quickstart.gif)
+
 # Getting Started
 Install latest version to /usr/local/bin (or for additional options, see [wiki](https://github.com/stelligent/mu/wiki/Installation)):
 
