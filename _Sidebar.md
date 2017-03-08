@@ -1,5 +1,6 @@
 
 * [Installation](Installation)
+* [Quickstart](Quickstart)
 * [Examples](Home#examples)
 * [Reference](Home#reference)
  * [Environments](Environments)
