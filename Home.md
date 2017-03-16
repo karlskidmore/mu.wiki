@@ -21,7 +21,7 @@ curl -s https://raw.githubusercontent.com/stelligent/mu/master/install.sh | sh
 Assuming your project already has a Dockerfile, you can initialize your mu.yml file with: `mu init`.  More details available in the [quickstart](https://github.com/stelligent/mu/wiki/Quickstart).
 
 # Examples
-Check out the examples to see common `mu.yml` configuration use cases:
+Check out the the following snippets of `mu.yml` configuration that you can use in your own project:
 
 * **[Basic](https://github.com/stelligent/mu/tree/develop/examples/basic)** - Simple website with continuous delivery pipeline deploying to dev and prod environments
 * **[Test Automation](https://github.com/stelligent/mu/tree/develop/examples/pipeline-newman)** - Example of automating end-to-end testing via [Newman](https://github.com/postmanlabs/newman)
