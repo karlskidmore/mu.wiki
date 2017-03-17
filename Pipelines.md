@@ -23,7 +23,8 @@ service:
   # Define the behavior of the pipeline
   pipeline:
       source:
-        repo: stelligent/microservice-exemplar  # The GitHub repo slug to build (default: none)
+        provider: GitHub                        # GitHub or CodeCommit (default: GitHub)
+        repo: stelligent/microservice-exemplar  # The GitHub repo slug or CodeCommit repo name to build (default: none)
         branch: mu                              # The branch to build from (default: master)
       build:
         image: aws/codebuild/java:openjdk-8     # The image to use for CodeBuild job (default: aws/codebuild/ubuntu-base:latest)
