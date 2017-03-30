@@ -1,6 +1,7 @@
 Environments are defined to become a target for deploying services to.  Each environment is a CloudFormation stack consisting of the following resources:
 
 * **VPC** – To provide the network infrastructure to launch the ECS container instances into. Optionally, you can target an existing VPC.
+* **Consul Cluster** - A cluster of consul servers (in ECS and ASG)
 * **ECS Cluster** – The cluster that the services will be deployed into.
 * **Auto Scaling Group** – To manage the ECS container instances that contain the compute resources for running the containers.  Auto scaling policies will be defined based on memory entitlements in the cluster.
 * **Application Load Balancer** – To provide load balancing for the microservices running in containers.
@@ -37,6 +38,10 @@ environments:
       hostedzone: mydomain.com      # HostedZone in Route53 to create ELB DNS for.  Leave blank to not create DNS (default: none)
       name: api                     # Name to register in hostedzone for ELB DNS.  (default: environment name)
       certificate: arn:aws:acm:...  # The ARN of a certificate in ACM.  If defined, will create HTTPS listener in ELB.  (default: none)
+
+    ### Attributes for Service Discovery
+    discovery:
+      provider: consul              # Which provider to use for service discovery.  Currently, only consul is supported (default: none)
 
     ### Attributes for the VPC to target.  If not defined, a VPC will be created. (default: none)
     vpcTarget:

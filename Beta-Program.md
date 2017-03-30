@@ -33,6 +33,7 @@ Assuming your project already has a Dockerfile, you can initialize your mu.yml f
 Check out the the following snippets of `mu.yml` configuration that you can use in your own project:
 
 * **[Basic](https://github.com/stelligent/mu/tree/develop/examples/basic)** - Simple website with continuous delivery pipeline deploying to dev and prod environments
+* **[Service Discovery](https://github.com/stelligent/mu/tree/develop/examples/consul)** - Service discovery via [Consul](https://www.consul.io/) and [Registrator](http://gliderlabs.com/registrator/latest/)
 * **[Test Automation](https://github.com/stelligent/mu/tree/develop/examples/pipeline-newman)** - Example of automating end-to-end testing via [Newman](https://github.com/postmanlabs/newman)
 * **[Env Variables](https://github.com/stelligent/mu/tree/develop/examples/service-env-vars)** - Defining environment variables for the service
 * **[HTTPS](https://github.com/stelligent/mu/tree/develop/examples/elb-https)** - Enable HTTPS on the ALB for an environment
