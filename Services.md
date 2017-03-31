@@ -51,6 +51,9 @@ service:
 # Deploy the service to an environment
 > mu service deploy <environment_name>
 
+# View the logs for a service in a given environment
+> mu pipeline logs [--follow] [-s <service_name>] <environment_name> [filter]
+
 # Undeploy the service from an environment
 > mu service undeploy <environment_name> [<service_name>]
 ```

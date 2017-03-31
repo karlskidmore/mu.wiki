@@ -47,6 +47,9 @@ service:
 # Upsert the pipeline
 > mu pipeline up [-t <repo_token>]
 
+# View the logs from the CodeBuild project in your pipeline
+> mu pipeline logs [--follow] [-s <service_name>] [filter]
+
 # Terminate the pipeline
 > mu pipeline terminate [<service_name>]
 ```

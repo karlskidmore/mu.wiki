@@ -64,6 +64,9 @@ environments:
 # Show details about a specific environment (ECS container instances, Running services, etc)
 > mu env show <environment_name>
 
+# View the logs from EC2 instances in your cluster
+> mu env logs [--follow] <environment_name> [filter]
+
 # Upsert an environment
 > mu env up <environment_name>
 
