@@ -5,6 +5,7 @@
 * [Reference](Home#reference)
  * [Environments](Environments)
  * [Services](Services)
+ * [Databases](Databases)
  * [Pipelines](Pipelines)
  * [CLI](CLI-Usage)
  * [Service Discovery](Service-Discovery)
