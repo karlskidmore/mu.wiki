@@ -17,6 +17,7 @@ environments:
 
   # The unique name of the environment  (required)
   - name: dev
+    provider: ecs                   # The type of environment to use, ec2 or ecs (default: ecs)
 
 
     ### Attributes for the ECS container instances
@@ -46,7 +47,7 @@ environments:
     ### Attributes for the VPC to target.  If not defined, a VPC will be created. (default: none)
     vpcTarget:
         vpcId: vpc-xxxxx            # The id of the VPC to launch ECS container instances into
-        ecsSubnetIds:               # The list of subnets to use for ECS container instances
+        instanceSubnetIds:          # The list of subnets to use for ECS container instances
           - subnet-xxxxx
           - subnet-xxxxy
           - subnet-xxxxz
