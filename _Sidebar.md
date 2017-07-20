@@ -10,4 +10,5 @@
  * [CLI](CLI-Usage)
  * [Service Discovery](Service-Discovery)
  * [Custom CloudFormation](Custom-CloudFormation)
+ * [Traditional Infrastructure](Traditional-Infrastructure)
 * [Contributing](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md)

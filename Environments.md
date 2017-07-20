@@ -34,7 +34,7 @@ environments:
       scaleInThreshold: 30          # Threshold for % memory utilization to scale in ECS container instances (default: 30)
 
     ### Attributes for the ELB
-    loadBalancer:
+    loadbalancer:
       internal: true                # Whether to create an internal ELB or not (default: false)
       hostedzone: mydomain.com      # HostedZone in Route53 to create ELB DNS for.  Leave blank to not create DNS (default: none)
       name: api                     # Name to register in hostedzone for ELB DNS.  (default: environment name)
