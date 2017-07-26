@@ -19,6 +19,7 @@ service:
   dockerfile: ./Dockerfile           # The relative path to the Dockerfile to build images (default: ./Dockerfile)
   imageRepository: tutum/hello-world # The repository to push images to and deploy services from.  Leave unset to have mu manage an ECR repository (default: none)
   port: 80                           # The port to expose from the container (default: 8080)
+  protocol: http                     # The protocol for the port exposed from the container (default: http)
   healthEndpoint: /health            # The endpoint inside the container to determine if the task is healthy (default: /health)
   cpu: 20                            # The number of CPU units to allocate to each task (default: 10)
   memory: 400                        # The amount of memory in MiB to allocate to each task (default: 300)
@@ -28,6 +29,10 @@ service:
     - /bananas
     - /apples
 
+  # The hostnames to match on in the ALB and route to this service.  Leave blank to not create an ALB target group for this service (default: none)
+  hostPatterns:
+    - my-service.*
+
   # The priority for resolving the pathPatterns from the ALB (between 1 and 99999)
   priority: 25
 
@@ -35,7 +40,7 @@ service:
   environment:
     DB_TYPE: mysql                  # Define an environment variable for all environments by have a string for value
     DB_URL:                         # Define an different value per environment by have a map for value
-        dev:  10.0.0.1:3306
+        acpt:  10.0.0.1:3306
         prod: 10.0.100.5:3306
 
 ```

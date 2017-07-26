@@ -27,15 +27,18 @@ service:
         repo: stelligent/microservice-exemplar  # The GitHub repo slug or CodeCommit repo name to build (default: none)
         branch: mu                              # The branch to build from (default: master)
       build:
+        disabled: false                         # Disable the build stage of the pipeline (default: false)
         image: aws/codebuild/java:openjdk-8     # The image to use for CodeBuild job (default: aws/codebuild/ubuntu-base:latest)
         type: linuxContainer
         computeType: BUILD_GENERAL1_SMALL       # The type of compute instance for builds (default: BUILD_GENERAL1_SMALL)
       acceptance:
-        environment: dev                        # The environment name to deploy to for testing (default: dev)
+        disabled: false                         # Disable the acceptance stage of the pipeline (default: false)
+        environment: acceptance                 # The environment name to deploy to for testing (default: acceptance)
         image: aws/codebuild/java:openjdk-8     # The image to use for CodeBuild test job (default: aws/codebuild/ubuntu-base:latest)
         type: linuxContainer
         computeType: BUILD_GENERAL1_SMALL       # The type of compute instance for testing builds (default: BUILD_GENERAL1_SMALL)
       production:
+        disabled: false                         # Disable the production stage of the pipeline (default: false)
         environment: production                 # The environment name to deploy to for production (default: production)
 ```
 

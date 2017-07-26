@@ -1,11 +1,11 @@
 Anytime mu manages AWS resources, it is done via a CloudFormation template.  To preview the template without actually making any changes in your AWS account, add the `--dryrun` or `-d` flag.  For example:
 
 ```
-> mu -d env up dev
-Upserting VPC environment 'dev' ...
-  DRYRUN: Skipping create of stack named 'mu-vpc-dev'.  Template and parameters written to '/tmp/mu-cloudformation'
-Upserting ECS environment 'dev' ...
-  DRYRUN: Skipping create of stack named 'mu-cluster-dev'.  Template and parameters written to '/tmp/mu-cloudformation'
+> mu -d env up acceptance
+Upserting VPC environment 'acceptance' ...
+  DRYRUN: Skipping create of stack named 'mu-vpc-acceptance'.  Template and parameters written to '/tmp/mu-cloudformation'
+Upserting ECS environment 'acceptance' ...
+  DRYRUN: Skipping create of stack named 'mu-cluster-acceptance'.  Template and parameters written to '/tmp/mu-cloudformation'
 ```
 
 You can then view the CloudFormation templates and the parameter files passed into the templates in the directory provided in the output message.

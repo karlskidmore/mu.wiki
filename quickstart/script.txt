@@ -25,7 +25,7 @@ clear
 mu pipeline list
 mu svc show 
 mu env ls
-mu env show dev
+mu env show acceptance
 
 clear
 # Test the app

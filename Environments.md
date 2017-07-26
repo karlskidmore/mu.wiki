@@ -16,7 +16,7 @@ Environments are defined to become a target for deploying services to.  Each env
 environments:
 
   # The unique name of the environment  (required)
-  - name: dev
+  - name: acceptance
     provider: ecs                   # The type of environment to use, ec2 or ecs (default: ecs)
 
 

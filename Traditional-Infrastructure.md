@@ -8,7 +8,7 @@ To configure an environment to use traditional EC2 instances for each service ra
 ---
 
 environments:
-  - name: dev
+  - name: acceptance
     provider: ec2
 
 ```
