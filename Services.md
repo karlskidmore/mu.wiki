@@ -1,6 +1,6 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
-# Services
+
 Services are first pushed to an ECR repository and then deployed to a specific environment.  Each service is a CloudFormation stack consisting of the following resources:
 
 * **Task Definition** – An ECS task definition referencing the image and tag in the ECR repo.

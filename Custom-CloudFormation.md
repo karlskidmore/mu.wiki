@@ -1,5 +1,6 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
+
 Anytime mu manages AWS resources, it is done via a CloudFormation template.  To preview the template without actually making any changes in your AWS account, add the `--dryrun` or `-d` flag.  For example:
 
 ```

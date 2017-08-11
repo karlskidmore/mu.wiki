@@ -1,5 +1,6 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
+
 # Demo
 Watch the 90 second demo below to see mu in action!
 
