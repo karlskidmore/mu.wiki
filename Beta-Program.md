@@ -1,4 +1,4 @@
-<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="50">
+<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
 Welcome to the beta program for **mu**!  The goal of this program is to receive feedback from potential users of this tool before a GA release.  We need your _brutally honest_ thoughts, suggestions, and opinions...don't hold back!
