@@ -1,3 +1,5 @@
+<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
+<br/>
 To install the latest version to /usr/local/bin:
 
 ```bash

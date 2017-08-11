@@ -1,3 +1,5 @@
+<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
+<br/>
 Check out the following pages for details on specific subcommands:
 
 * **[Environments](https://github.com/stelligent/mu/wiki/Environments#commands)** - managing VPCs, ECS clusters, container instances and ALBs

@@ -1,3 +1,5 @@
+<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
+<br/>
 A pipeline can be created for each service that consists of the following steps:
 
 * **Source** - Retrieve source from GitHub for a specific branch.  Triggered on each commit.

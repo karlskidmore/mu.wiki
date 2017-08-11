@@ -1,3 +1,5 @@
+<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
+<br/>
 Some applications prefer not to run as Docker containers and therefore would rather launch traditional EC2 instances for each microservice as seen in the following diagram:
 
 ![Environment Diagram](https://github.com/stelligent/mu/wiki/img/ms-architecture-ec2.png)

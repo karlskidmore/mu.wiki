@@ -1,3 +1,5 @@
+<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
+<br/>
 `...this is the original envisioning document for this project...`
 
 # Problem Statement

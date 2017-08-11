@@ -1,3 +1,5 @@
+<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
+<br/>
 Service discovery is enabled via [Consul](https://www.consul.io/).  When enabled, a Consul cluster is created in its own CloudFormation stack and referenced from the environment.  When enabled, [Registrator](http://gliderlabs.com/registrator/latest/) is run as a task on each ECS instance and automatically registers each service with the consul cluster.
 
 # Configuration

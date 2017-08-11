@@ -1,3 +1,5 @@
+<img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
+<br/>
 A database can be created for each service and then referenced by the service.  The service will have access to the following variables to use as environment variables:
 
 * **DatabaseName** - Name of the database that was created
