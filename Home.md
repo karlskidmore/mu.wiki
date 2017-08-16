@@ -35,6 +35,7 @@ Check out the the following snippets of `mu.yml` configuration that you can use 
 * **[DNS](https://github.com/stelligent/mu/tree/develop/examples/elb-dns)** - Associate Route53 resource record with ALB for an environment
 * **[VPC Target](https://github.com/stelligent/mu/tree/develop/examples/vpc-target)** - Targeting an existing VPC for an environment
 * **[Custom CloudFormation](https://github.com/stelligent/mu/tree/develop/examples/custom-cloudformation)** - Demonstration of adding custom AWS resources via CloudFormation
+* **[VPN Connection](https://github.com/stelligent/mu/tree/develop/examples/vpn)** - Demonstration of adding VPN via CloudFormation
 * **[Traditional Infrastructure](https://github.com/stelligent/mu/tree/develop/examples/ec2-provider)** - Demonstration of using EC2 + CodeDeploy rather than ECS for running services
 
 # Reference
