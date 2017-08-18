@@ -2,6 +2,7 @@
 * [Installation](Installation)
 * [Quickstart](Quickstart)
 * [Examples](Home#examples)
+* [FAQ](FAQ)
 * [Reference](Home#reference)
  * [Environments](Environments)
  * [Services](Services)
