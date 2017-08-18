@@ -11,7 +11,7 @@ Yes!  You can target an existing VPC in your `mu.yml`.  Check out the [vpc-targe
 Yes!  You can provide CloudFormation in your `mu.yml` to define the VPN.  Check out the [vpn](https://github.com/stelligent/mu/tree/develop/examples/vpn) example to learn more.
 
 ### Can I use mu to deploy my app directly to EC2 instances rather than using Docker and ECS?
-Yes!  You can configure your environments to use EC2 and CodeDeploy rather than ECS inside your `mu.yml`.  Check out the [vpn](https://github.com/stelligent/mu/tree/develop/examples/ec2-provider) example to learn more.
+Yes!  You can configure your environments to use EC2 and CodeDeploy rather than ECS inside your `mu.yml`.  Check out the [ec2-provider](https://github.com/stelligent/mu/tree/develop/examples/ec2-provider) example to learn more.
 
 ### Why is there still a CloudFormation stack named `mu-bucket-codepipeline` after I terminated my pipeline?
 The `mu-bucket-codepipeline` stack contains an S3 bucket for CodePipeline artifacts.  It is shared by all pipelines that are deployed in a given region for an account.  Therefore, since it is shared, it isn't safe to assume it can be deleted whenever a pipeline is terminated.  Additionally, the bucket is likely not empty which would cause an error when CloudFormation tried to delete it.  Alternatively, the bucket could have a `DeletionPolicy` of `Retain`, but that would cause a conflict the next time pipeline was created and the `mu-bucket-codepipeline` stack was recreated.
