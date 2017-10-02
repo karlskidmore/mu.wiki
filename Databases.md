@@ -29,6 +29,11 @@ service:
       iamAuthentication: true                   # Enable IAM authentication (default: false)
       masterUsername: admin                     # RDS master username (default: admin)
       allocatedStorage: 100                     # Storage requirement (in GB) (default: none)
+
+      ### Custom tags for the stacks
+      tags:
+        FOO: bar                    # Create a tag with key `FOO` and value `bar`
+        HELLO: world                # Create a tag with key `HELLO` and value `world`
 ```
 
 ## Commands

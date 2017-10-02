@@ -1,6 +1,19 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+### How can multiple developers run the same app multiple times in the same account without affecting each other?
+You can override the namespace, which is a prefix that mu uses on all CloudFormation stacks (default is `mu`).  There are 3 ways to set the namespace, in order of precedence:
+
+* Via cli flag: `mu -n foo env ls`
+* Via environment variable: `MU_NAMESPACE=foo`
+* Via mu.yml: `namespace: foo`
+
+### Can I provide my own tags to apply to the resources that mu creates?
+Yes!  You can add a `tags:` map to the environments, services, databases and pipelines in your `mu.yml`
+
+### Can I manage the IAM roles myself rather than letting mu do it for me?
+Yes! For more details, check out the [IAM](https://github.com/stelligent/mu/wiki/IAM) wiki page.
+
 ### How can I customize the CloudFormation stacks that mu creates for my environment/service/database/pipeline?
 You can provide custom CloudFormation YAML in your `mu.yml` that gets merged into the templates that mu creates.  To learn more, check out [Custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation) to learn more.
 

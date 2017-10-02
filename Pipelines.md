@@ -43,6 +43,11 @@ service:
       production:
         disabled: false                         # Disable the production stage of the pipeline (default: false)
         environment: production                 # The environment name to deploy to for production (default: production)
+
+      ### Custom tags for the stacks
+      tags:
+        FOO: bar                    # Create a tag with key `FOO` and value `bar`
+        HELLO: world                # Create a tag with key `HELLO` and value `world`
 ```
 
 ## Commands

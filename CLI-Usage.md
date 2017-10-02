@@ -26,6 +26,12 @@ The following args are available on all subcommands:
 # or via environment variable
 > AWS_PROFILE=my-profie mu ...
 
+# Assume role role before connecting to AWS service
+> mu -a arn:aws:iam....
+
+# Use a different namespace for your cloudformation stacks (default: "mu")
+> mu -n foo ...
+
 ```
 
 
