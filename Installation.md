@@ -14,3 +14,13 @@ curl -s https://getmu.io/install.sh | INSTALL_VERSION=0.1.0 INSTALL_DIR=~/bin sh
 ```
 
 Of course, if you're appalled at the idea of [curl | bash](https://sysdig.com/blog/friends-dont-let-friends-curl-bash/) installers, then you can always just download the [latest version](https://github.com/stelligent/mu/releases/latest) directly.
+
+# Homebrew
+
+To install via Homebrew:
+
+```
+brew tap stelligent/tap
+brew install mu-cli
+```
+
