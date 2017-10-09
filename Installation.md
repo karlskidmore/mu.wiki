@@ -24,3 +24,8 @@ brew tap stelligent/tap
 brew install mu-cli
 ```
 
+To install the latest version from the `develop` branch:
+
+```
+brew install mu-cli --devel
+```
