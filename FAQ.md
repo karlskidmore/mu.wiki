@@ -17,6 +17,12 @@ Yes! For more details, check out the [IAM](https://github.com/stelligent/mu/wiki
 ### How can I customize the CloudFormation stacks that mu creates for my environment/service/database/pipeline?
 You can provide custom CloudFormation YAML in your `mu.yml` that gets merged into the templates that mu creates.  To learn more, check out [Custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation) to learn more.
 
+### Can I customize the Parameter Group for my RDS DB instance?
+Yes via [custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation).  Check out the [example](https://github.com/stelligent/mu/tree/develop/examples/db-param-group) for enabling case insensitive table names.
+
+### Can I customize the Load Balancer attributes for my ELB?
+Yes via [custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation).  Check out the [example](https://github.com/stelligent/mu/tree/develop/examples/elb-sticky-session) for enabling sticky sessions.
+
 ### Can I reuse an existing VPC rather than having mu create one for me?
 Yes!  You can target an existing VPC in your `mu.yml`.  Check out the [vpc-target](https://github.com/stelligent/mu/tree/develop/examples/vpc-target) example to learn more.
 
