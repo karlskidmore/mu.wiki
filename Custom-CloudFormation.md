@@ -46,3 +46,5 @@ templates:
 
 In this example, the `mu-cluster-example` stack will be updated to include an additional security group named `ExtraSG`.  Additionally, the existing resource that mu creates named `ContainerInstances` will be modified to include the additional security group.
 
+
+**WARNING**: do not use the short for for intrinsic functions (e.g. use `Fn::Sub`, not `!Sub`).  The `!` is a YAML tag and is not able to survive deserialization and serialization.
