@@ -32,5 +32,6 @@ COPY index.html /usr/share/nginx/html/index.html
 * Initialize the `mu.yml` and `buildspec.yml` files: `mu init --port 80 --env`
 * Commit and push: `git add --all && git commit -m "mu init" && git push`
 * Create the pipeline: `mu pipeline up`
+** Enter your GitHub Token when prompted (creation of OAuth GitHub token guide [here](https://github.com/stelligent/devops-essentials/wiki/Prerequisites#create-an-oauth-token-in-github))
 * Show the status of the service: `mu svc show`
 
