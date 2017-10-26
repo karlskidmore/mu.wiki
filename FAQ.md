@@ -37,6 +37,11 @@ The `mu-bucket-codepipeline` stack contains an S3 bucket for CodePipeline artifa
 
 Therefore, the best approach was to retain the CloudFormation stack that managed the bucket.  If you would like to delete the stack, then you should first empty the bucket with `aws s3 rm s3://mu-codepipeline-<region>-<account_id> --recursive` and then delete the CloudFormation stack.
 
+### I can't find the command I'm looking for.
+From the command line, enter `mu help` to see the list of available commands.
+You can also see more details on the [CLI Usage page](https://github.com/stelligent/mu/wiki/CLI-Usage).
+
+
 ### How can I contribute to mu?
 Awesome!  Check out the [contributing guidelines](CONTRIBUTING.md) to get involved.
 
