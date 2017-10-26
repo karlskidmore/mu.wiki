@@ -39,7 +39,7 @@ Therefore, the best approach was to retain the CloudFormation stack that managed
 
 ### I can't find the command I'm looking for.
 From the command line, enter `mu help` to see the list of available commands.
-You can also find more details on the [CLI Usage page](https://github.com/stelligent/mu/wiki/CLI-Usage).
+You can also find more details on the [CLI page](https://github.com/stelligent/mu/wiki/CLI-Usage).
 
 ### Why "mu"?  How is it pronounced?
 mu (or μ) is the 12th letter of the greek alphabet and is often used to represent "micro", a unit prefix in the metric system.  So mu is a reference to a microservice architecture.
