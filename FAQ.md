@@ -41,6 +41,11 @@ Therefore, the best approach was to retain the CloudFormation stack that managed
 From the command line, enter `mu help` to see the list of available commands.
 You can also find more details on the [CLI Usage page](https://github.com/stelligent/mu/wiki/CLI-Usage).
 
+### Why "mu"?  How is it pronounced?
+mu (or μ) is the 12th letter of the greek alphabet and is often used to represent "micro", a unit prefix in the metric system.  So mu is a reference to a microservice architecture.
+
+mu is pronounced "mew" (:cat2), not "moo" (:cow2)
+<iframe src="//commons.wikimedia.org/wiki/File:en-us-mu.ogg?embedplayer=yes" width="175" height="20" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
 
 ### How can I contribute to mu?
 Awesome!  Check out the [contributing guidelines](CONTRIBUTING.md) to get involved.
