@@ -44,8 +44,7 @@ You can also find more details on the [CLI Usage page](https://github.com/stelli
 ### Why "mu"?  How is it pronounced?
 mu (or μ) is the 12th letter of the greek alphabet and is often used to represent "micro", a unit prefix in the metric system.  So mu is a reference to a microservice architecture.
 
-mu is pronounced "mew" (:cat2), not "moo" (:cow2)
-<iframe src="//commons.wikimedia.org/wiki/File:en-us-mu.ogg?embedplayer=yes" width="175" height="20" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+mu is pronounced "mew" (:cat2:), not "moo" (:cow2:).  Still unsure...[listen!](https://www.youtube.com/watch?v=yr3Ps7gZU18)
 
 ### How can I contribute to mu?
 Awesome!  Check out the [contributing guidelines](CONTRIBUTING.md) to get involved.
