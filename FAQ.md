@@ -37,6 +37,15 @@ The `mu-bucket-codepipeline` stack contains an S3 bucket for CodePipeline artifa
 
 Therefore, the best approach was to retain the CloudFormation stack that managed the bucket.  If you would like to delete the stack, then you should first empty the bucket with `aws s3 rm s3://mu-codepipeline-<region>-<account_id> --recursive` and then delete the CloudFormation stack.
 
+### I can't find the command I'm looking for.
+From the command line, enter `mu help` to see the list of available commands.
+You can also find more details on the [CLI page](https://github.com/stelligent/mu/wiki/CLI-Usage).
+
+### Why "mu"?  How is it pronounced?
+mu (or μ) is the 12th letter of the greek alphabet and is often used to represent "micro", a unit prefix in the metric system.  So mu is a reference to a microservice architecture.
+
+mu is pronounced "mew" (:cat2:), not "moo" (:cow2:).  Still unsure...[listen!](https://www.youtube.com/watch?v=yr3Ps7gZU18)
+
 ### How can I contribute to mu?
 Awesome!  Check out the [contributing guidelines](CONTRIBUTING.md) to get involved.
 
