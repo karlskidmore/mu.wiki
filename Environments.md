@@ -26,9 +26,11 @@ environments:
     ### Attributes for the ECS container instances
     cluster:
       imageId: ami-xxxxxx           # The AMI to use for the ECS container instances (default: latest ECS optimized AMI)
+      osType: amazon                # Type of OS.  Supported values: amazon, centos7 (default: amazon)
       instanceType: t2.micro        # The instance type to use for the ECS container instances (default: t2.micro)
       instanceTenancy: default      # Whether to use default or dedicated tenancy (default: default)
       desiredCapacity: 1            # Desired number of ECS container instances (default 1)
+      minSize: 1                    # Min size to scale the ECS ASG to (default: 1)
       maxSize: 2                    # Max size to scale the ECS ASG to (default: 2)
       keyName: my-keypair           # name of EC2 keypair to associate with ECS container instances. Launches bastion host if defined. (default: none)
       sshAllow: 0.0.0.0/0           # CIDR block to allow SSH access from (default: 0.0.0.0/0)
