@@ -23,6 +23,9 @@ Yes via [custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-Clo
 ### Can I customize the Load Balancer attributes for my ELB?
 Yes via [custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation).  Check out the [example](https://github.com/stelligent/mu/tree/develop/examples/elb-sticky-session) for enabling sticky sessions.
 
+### Can I customize the CIDR blocks used in the VPC ?
+Yes via [custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation).  Check out the [example](https://github.com/stelligent/mu/tree/develop/examples/custom-cidr) for using custom CIDR blocks.
+
 ### Can I reuse an existing VPC rather than having mu create one for me?
 Yes!  You can target an existing VPC in your `mu.yml`.  Check out the [vpc-target](https://github.com/stelligent/mu/tree/develop/examples/vpc-target) example to learn more.
 
