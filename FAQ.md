@@ -9,13 +9,13 @@ You can override the namespace, which is a prefix that mu uses on all CloudForma
 * Via mu.yml: `namespace: foo`
 
 ### Can I provide my own tags to apply to the resources that mu creates?
-Yes!  You can add a `tags:` map to the environments, services, databases and pipelines in your `mu.yml`
+You can provide custom tags in your `mu.yml` that gets merged into the templates that mu creates.  To learn more, check out [Custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation).
 
 ### Can I manage the IAM roles myself rather than letting mu do it for me?
 Yes! For more details, check out the [IAM](https://github.com/stelligent/mu/wiki/IAM) wiki page.
 
 ### How can I customize the CloudFormation stacks that mu creates for my environment/service/database/pipeline?
-You can provide custom CloudFormation YAML in your `mu.yml` that gets merged into the templates that mu creates.  To learn more, check out [Custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation) to learn more.
+You can provide custom CloudFormation YAML in your `mu.yml` that gets merged into the templates that mu creates.  To learn more, check out [Custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation).
 
 ### Can I customize the Parameter Group for my RDS DB instance?
 Yes via [custom CloudFormation](https://github.com/stelligent/mu/wiki/Custom-CloudFormation).  Check out the [example](https://github.com/stelligent/mu/tree/develop/examples/db-param-group) for enabling case insensitive table names.

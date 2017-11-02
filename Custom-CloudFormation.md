@@ -15,7 +15,7 @@ You can then view the CloudFormation templates and the parameter files passed in
 
 # Customization
 
-You can customize the generated CloudFormation by adding a `templates` section to your mu.yml file.  The [custom-cloudformation](https://github.com/stelligent/mu/blob/develop/examples/custom-cloudformation) example in the GitHub repo provides a good demonstration:
+You can customize the generated CloudFormation by adding a `templates` section to your mu.yml file.  Additionally, you can override the tags applied to the stacks and the parameters used by the stacks via the `tags:` and `parameters:` sections respectively.  The [custom-cloudformation](https://github.com/stelligent/mu/blob/develop/examples/custom-cloudformation) example in the GitHub repo provides a good demonstration:
 
 ```
 environments:
@@ -42,9 +42,44 @@ templates:
       ContainerInstances:
         Properties:
           SecurityGroups: [ !Ref ExtraSG ]
+
+
+## Override stack parameters
+parameters:
+  'mu-environment-acceptance':
+    ImageId: ami-xxx
+
+## Override stack tags
+tags:
+  'mu-environment-acceptance':
+    CostCenter: research
 ```
 
 In this example, the `mu-cluster-example` stack will be updated to include an additional security group named `ExtraSG`.  Additionally, the existing resource that mu creates named `ContainerInstances` will be modified to include the additional security group.
 
 
 **WARNING**: do not use the short for for intrinsic functions (e.g. use `Fn::Sub`, not `!Sub`).  The `!` is a YAML tag and is not able to survive deserialization and serialization.
+
+# Extensions
+You can share custom CloudFormation via extensions.  The [exteension](https://github.com/stelligent/mu/blob/develop/examples/extension) example in the GitHub repo provides a good demonstration:
+
+```
+## Supported URL can be:
+##  - relative path to a directory, zipball or tarball
+##  - s3 URL to zipball or tarball
+##  - http/https/file URL to zipball or tarball
+extensions:
+  - url: security-group                     # relative path
+  - url: s3://my-bucket/prefix/file.zip
+  - url: https://www.mysite.com/file.tar.gz
+```
+
+You can optionally specify a `mu-extension.yml` file in the root of your extension:
+
+```
+name: bucket            # name of extension
+version: '1.0'          # version of extension
+
+## use 'templateUpdateMode: replace' to completely replace a template
+templateUpdateMode: merge
+```
