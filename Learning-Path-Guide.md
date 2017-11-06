@@ -21,7 +21,8 @@ Are you able to:
 
 ## mu
 
-1. Listen to the [mu podcast](https://stelligent.com/2017/07/20/devops-on-aws-radio-mu-devops-on-aws-tool-episode-10/)  
+1. Listen to the [mu podcast](https://stelligent.com/2017/07/20/devops-on-aws-radio-mu-devops-on-aws-tool-episode-10/)
+
 Can you answer these questions from the podcast:
 - [ ] What is mu and what problem does it solve? What are its benefits?
 - [ ] How does someone use mu (including prereqs)?
