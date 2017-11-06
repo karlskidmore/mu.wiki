@@ -49,4 +49,5 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] [Lab 3](https://github.com/stelligent/mu-workshop-lab3)
 
 # Finished?
-If so, you're ready to go out into the world and be a mu master!
+If so, you're ready to go out into the world and be a mu master!  
+If you want to see more examples and possibilities of how to use mu, check out the [mu runbooks](https://github.com/stelligent/playbooks-runbooks/wiki#runbooks).
