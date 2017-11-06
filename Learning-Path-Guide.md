@@ -41,7 +41,7 @@ Can you answer these questions from the video:
 - [ ] What are some of the cfn stacks that were created by mu? (Hint: one is 'mu-cluster-dev')
 - [ ] What AWS service uses buildspec.yml files?
 - [ ] What kind of database did Casey add to the mu.yml template?
-- [ ] Casey mentions an AWS service that manages secrets. What is that it?
+- [ ] Casey mentions an AWS service that manages secrets. What is it?
 
 ### Hands-on Practice with mu Blogs
 
