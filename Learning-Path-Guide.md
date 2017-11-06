@@ -33,7 +33,7 @@ Can you answer these questions from the podcast:
 
 2. Watch the [mu video example](https://stelligent.com/2017/07/28/screencast-full-stack-devops-on-aws-tool/)
 
-### Hands-on Practice with [mu Blogs](https://stelligent.com/category/mu/)
+### Hands-on Practice with mu Blogs
 
 Go through the [mu blogs](https://stelligent.com/category/mu/).
 
