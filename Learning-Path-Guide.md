@@ -40,6 +40,7 @@ Can you answer these questions from the video:
 - [ ] What are the different stages in Casey's CodePipeline pipeline? (Hint: the first one is 'Source')
 - [ ] What are some of the cfn stacks that were created by mu? (Hint: one is 'mu-cluster-dev')
 - [ ] What AWS service uses buildspec.yml files?
+- [ ] What kind of database did Casey add to the mu.yml template?
 
 ### Hands-on Practice with mu Blogs
 
