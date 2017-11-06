@@ -39,6 +39,7 @@ Can you answer these questions from the video:
 - [ ] What command allows you to view a list of your mu environments?
 - [ ] What are the different stages in Casey's CodePipeline pipeline? (Hint: the first one is 'Source')
 - [ ] What are some of the cfn stacks that were created by mu? (Hint: one is 'mu-cluster-dev')
+- [ ] What AWS service uses buildspec.yml files?
 
 ### Hands-on Practice with mu Blogs
 
