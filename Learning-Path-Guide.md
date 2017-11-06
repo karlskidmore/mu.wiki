@@ -34,6 +34,12 @@ Can you answer these questions from the podcast:
 
 2. Watch the [mu video example](https://stelligent.com/2017/07/28/screencast-full-stack-devops-on-aws-tool/)
 
+Can you answer these questions from the video:
+- [ ] What command line command allows you to view and follow along with the logs of the pipeline?
+- [ ] What command allows you to view a list of your mu environments?
+- [ ] What are the different stages in Casey's CodePipeline pipeline? (Hint: the first one is 'Source')
+- [ ] What are some of the cfn stacks that were created by mu? (Hint: one is 'mu-cluster-dev')
+
 ### Hands-on Practice with mu Blogs
 
 Go through the [mu blogs](https://stelligent.com/category/mu/).
