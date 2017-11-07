@@ -53,7 +53,7 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
 5. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
 
-### More Hands-on Practice with mu Labs:
+### More Hands-on Practice with mu Labs
 1. [Lab 1](https://github.com/stelligent/mu-workshop-lab1)
 2. [Lab 2](https://github.com/stelligent/mu-workshop-lab2)
 3. [Lab 3](https://github.com/stelligent/mu-workshop-lab3)
