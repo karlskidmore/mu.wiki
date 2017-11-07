@@ -47,17 +47,16 @@ Can you answer these questions from the video:
 
 Go through the [mu blogs](https://stelligent.com/category/mu/).
 
-- [ ] [Introducing mu: a tool for managing your microservices in AWS](https://stelligent.com/2017/04/11/mu-introduction-ecs-for-microservices/)
-- [ ] [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
-- [ ] [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
-- [ ] [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
-- [ ] [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
+1. [Introducing mu: a tool for managing your microservices in AWS](https://stelligent.com/2017/04/11/mu-introduction-ecs-for-microservices/)
+2. [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
+3. [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
+4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
+5. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
 
 ### More Hands-on Practice with mu Labs:
-- [ ] [Lab 1](https://github.com/stelligent/mu-workshop-lab1)
-- [ ] [Lab 2](https://github.com/stelligent/mu-workshop-lab2)
-- [ ] [Lab 3](https://github.com/stelligent/mu-workshop-lab3)
+1. [Lab 1](https://github.com/stelligent/mu-workshop-lab1)
+2. [Lab 2](https://github.com/stelligent/mu-workshop-lab2)
+3. [Lab 3](https://github.com/stelligent/mu-workshop-lab3)
 
 # Finished?
-If so, you're ready to go out into the world and be a mu master!  
-If you want to see more examples and possibilities of how to use mu, check out the [mu runbooks](https://github.com/stelligent/playbooks-runbooks/wiki#runbooks).
+If so, you're ready to go out into the world and be a mu master!
