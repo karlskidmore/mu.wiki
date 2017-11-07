@@ -61,7 +61,7 @@ In this example, the `mu-cluster-example` stack will be updated to include an ad
 **WARNING**: do not use the short for for intrinsic functions (e.g. use `Fn::Sub`, not `!Sub`).  The `!` is a YAML tag and is not able to survive deserialization and serialization.
 
 # Extensions
-You can share custom CloudFormation via extensions.  The [exteension](https://github.com/stelligent/mu/blob/develop/examples/extension) example in the GitHub repo provides a good demonstration:
+You can share custom CloudFormation via extensions.  The [extension](https://github.com/stelligent/mu/blob/develop/examples/extension) example in the GitHub repo provides a good demonstration:
 
 ```
 ## Supported URL can be:
