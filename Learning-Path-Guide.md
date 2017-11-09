@@ -62,6 +62,8 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] Why did we choose an image that has Node.js? What file do we add the image to? What AWS service uses this file?
 - [ ] What happens when you commit and push to git?
 3. [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
+- [ ] How is the database referenced from our microservice?
+- [ ] How are the URL and credentials passed to mu? What disadvantage does this have? Is there a workaround? (Hint: yes) What is it?
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
 5. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
 
