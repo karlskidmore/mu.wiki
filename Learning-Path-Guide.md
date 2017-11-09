@@ -49,7 +49,10 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 
 1. [Introducing mu: a tool for managing your microservices in AWS](https://stelligent.com/2017/04/11/mu-introduction-ecs-for-microservices/)
 - [ ] How did you install mu? Are there any other ways to install it? (Hint: Wiki Installation page)
-- [ ] Where did you initialize mu? Why in that location?
+- [ ] Where did you initialize mu? Why in that location? What's the command?
+- [ ] What command sets up a pipeline?
+- [ ] What's something (anything) you notice when you monitor the build logs?
+- [ ] If I had an environment called 'FooBar', what would the command be to view that environment's information?
 2. [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
 3. [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
