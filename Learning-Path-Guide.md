@@ -48,6 +48,8 @@ Can you answer these questions from the video:
 Go through the [mu blogs](https://stelligent.com/category/mu/).
 
 1. [Introducing mu: a tool for managing your microservices in AWS](https://stelligent.com/2017/04/11/mu-introduction-ecs-for-microservices/)
+- [ ] How did you install mu? Are there any other ways to install it? (Hint: Wiki Installation page)
+- [ ] Where did you initialize mu? Why in that location?
 2. [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
 3. [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
