@@ -54,6 +54,7 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] What's something (anything) you notice when you monitor the build logs?
 - [ ] If I had an environment called 'FooBar', what would the command be to view that environment's information?
 - [ ] What commands clean up the resources you've made?
+- [ ] After running the clean up commands, look at CloudFormation. Are there any remaining CloudFormation stacks? What are they? (You can now delete them from the console.)
 2. [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
 3. [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
