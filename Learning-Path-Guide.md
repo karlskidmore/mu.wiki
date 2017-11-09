@@ -60,6 +60,7 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] How does mu enable Continuous Delivery? What AWS service is involved with it?
 - [ ] What file do we manipulate to install Newman and run our tests automatically? What AWS service uses this file?
 - [ ] Why did we choose an image that has Node.js? What file do we add the image to? What AWS service uses this file?
+- [ ] What happens when you commit and push to git?
 3. [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
 5. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
