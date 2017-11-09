@@ -25,6 +25,9 @@ service:
   healthEndpoint: /health            # The endpoint inside the container to determine if the task is healthy (default: /health)
   cpu: 20                            # The number of CPU units to allocate to each task (default: 10)
   memory: 400                        # The amount of memory in MiB to allocate to each task (default: 300)
+  targetCPUUtilization: 80           # The target CPU utilization for autoscaling (default: 75)
+  minSize: 1                         # The minimum number of services for autoscaling (default: 1)
+  maxSize: 4                         # The maximum number of services for autoscaling (default: 2)
 
   # The paths to match on in the ALB and route to this service.  Leave blank to not create an ALB target group for this service (default: none)
   pathPatterns:
