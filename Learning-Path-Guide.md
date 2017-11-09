@@ -57,7 +57,7 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] After running the clean up commands, look at CloudFormation. Are there any remaining CloudFormation stacks? What are they? (You can now delete them from the console.)
 2. [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
 - [ ] Continuous Delivery helps go to production faster. What else does it do?
-- [ ] How does mu enable Continuous Delivery?
+- [ ] How does mu enable Continuous Delivery? What AWS service is involved with it?
 3. [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
 5. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
