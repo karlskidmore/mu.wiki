@@ -65,7 +65,7 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] How is the database referenced from our microservice?
 - [ ] How are the URL and credentials passed to mu? What disadvantage does this have? Is there a workaround? (Hint: yes) What is it?
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
-- [ ] What are the three approaches? What's the disadvantage of the first two?
+- [ ] What are the three approaches? What are the disadvantages of the first two?
 - [ ] What's the benefit of the 'client load balancer' approach?
 - [ ] What needs to be deployed using the 'client load balancer' approach?
 - [ ] What is Consul and what does it do?
