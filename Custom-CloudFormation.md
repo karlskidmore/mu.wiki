@@ -60,6 +60,34 @@ In this example, the `mu-cluster-example` stack will be updated to include an ad
 
 **WARNING**: do not use the short for for intrinsic functions (e.g. use `Fn::Sub`, not `!Sub`).  The `!` is a YAML tag and is not able to survive deserialization and serialization.
 
+# Handling Arrays
+By default, arrays are *merged* by concatenating them together.  In some cases, you may want to replace an entire array.  This can be done with `Fn::Replace`:
+
+```
+      ...
+
+      ContainerInstances:
+        Properties:
+          SecurityGroups:
+            Fn::Replace:
+              - !Ref ExtraSG
+```
+
+Additionally, if you want to merge values in a array, consider `Fn::Splice`:
+
+```
+    ...
+
+    Actions:
+      Fn::Splice:
+        - 1                 # start splice at index `1` in the existing list
+        - 2                 # merge with next `2` items
+        - - RunOrder: 10    # set the `RunOrder` for index `1`
+          - RunOrder: 20    # set the `RunOrder` for index `2`
+```
+
+
+
 # Extensions
 You can share custom CloudFormation via extensions.  The [extension](https://github.com/stelligent/mu/blob/develop/examples/extension) example in the GitHub repo provides a good demonstration:
 
