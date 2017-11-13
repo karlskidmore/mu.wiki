@@ -65,6 +65,15 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] How is the database referenced from our microservice?
 - [ ] How are the URL and credentials passed to mu? What disadvantage does this have? Is there a workaround? (Hint: yes) What is it?
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
+- [ ] What are the three approaches? What's the disadvantage of the first two?
+- [ ] What's the benefit of the 'client load balancer' approach?
+- [ ] What needs to be deployed using the 'client load balancer' approach?
+- [ ] What is Consul and what does it do?
+- [ ] What is Zuul and what does it do?
+- [ ] What file is Zuul configured in? How about Consul?
+- [ ] What is the curl command to get a list of all the bananas?
+- [ ] What is the client side load balancer we used? What is the service discovery tool?
+- [ ] How did mu enable service discovery in our microservice environment in this example?
 5. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
 
 ### More Hands-on Practice with mu Labs
