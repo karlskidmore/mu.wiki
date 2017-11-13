@@ -90,5 +90,9 @@ Check out the labs and see how you feel about them now that you've finished the 
 2. [Lab 2: Add Test Automation (requires Lab 1)](https://github.com/stelligent/mu-workshop-lab2)
 3. [Lab 3: Add Service Discovery (requires Lab 1)](https://github.com/stelligent/mu-workshop-lab3)
 
+### DIY Challenge
+
+Can you mu-ify this application...? (Coming soon)
+
 # Finished?
 If so, you're ready to go out into the world and be a mu master!
