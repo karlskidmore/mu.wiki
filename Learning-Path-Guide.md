@@ -75,6 +75,12 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] What is the client side load balancer we used? What is the service discovery tool?
 - [ ] How did mu enable service discovery in our microservice environment in this example?
 5. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
+- [ ] Are you locked into mu once the pipeline is up?
+- [ ] Why would you want to run WordPress with mu?
+- [ ] Did you create a new key pair named mu-wordpress or did you change the variable in mu.yml to a key pair you already had?
+- [ ] About how long did it take for the whole pipeline to finish spinning up?
+- [ ] What are some of the things mu is doing behind the scenes in this case? (Hint: answer is in the blog)
+- [ ] What are some of the things AWS CodePipeline and AWS CodeBuild is doing for us?
 
 ### More Hands-on Practice with mu Labs
 
