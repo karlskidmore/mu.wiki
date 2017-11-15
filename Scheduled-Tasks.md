@@ -29,7 +29,7 @@ when you run `mu svc deploy <environment>` manually.
 ## ECS Mode required
 `mu` supports both `ec2` (default) and `ecs` (non-default) service deployments.
 However, the `scheduled-tasks` feature described in this page is not yet implemented for EC2 instances.
-Therefore, if you require scheduled tasks functionality, you MUST add 'provider: ecs` to your service
+Therefore, if you require scheduled tasks functionality, you MUST add `provider: ecs` to your service
 definition, as in the example above.
 
 ## Dockerfile caveat
