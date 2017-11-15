@@ -70,7 +70,7 @@ Instead of using `cron(m h d m d)` expressions, you may also want to try "Fixed 
     command: ['curl','http://webhook.example.com/daily-cron']
 ```
 The `rate(interval)` form of scheduling has not undergone separate testing under `mu`, 
-but it should work, because the value of `expression` is simply passed to the CloudFormaation template as-is.
+but it should work, because the value of `expression` is simply passed to the CloudFormation template as-is.
 
 ## Timing of CloudWatch Events
 Also, be aware that <a href='http://docs.aws.amazon.com/AmazonCloudWatch/latest/events/RunLambdaSchedule.html'>CloudWatch
