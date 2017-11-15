@@ -8,6 +8,7 @@
  * [Services](Services)
  * [Databases](Databases)
  * [Pipelines](Pipelines)
+ * [Scheduled Tasks](ScheduledTasks)
  * [IAM](IAM)
  * [CLI](CLI-Usage)
  * [Service Discovery](Service-Discovery)
