@@ -30,6 +30,7 @@ Check out the the following snippets of `mu.yml` configuration that you can use 
 * **[Service Discovery](https://github.com/stelligent/mu/tree/develop/examples/consul)** - Service discovery via [Consul](https://www.consul.io/) and [Registrator](http://gliderlabs.com/registrator/latest/)
 * **[Test Automation](https://github.com/stelligent/mu/tree/develop/examples/pipeline-newman)** - Example of automating end-to-end testing via [Newman](https://github.com/postmanlabs/newman)
 * **[Databases](https://github.com/stelligent/mu/tree/develop/examples/database)** - Defining databases for a service
+* **[Scheduled Tasks](https://github.com/stelligent/mu/tree/develop/examples/scheduled-tasks)** - Defining commands to be run on a recurring schedule
 * **[Env Variables](https://github.com/stelligent/mu/tree/develop/examples/service-env-vars)** - Defining environment variables for the service
 * **[HTTPS](https://github.com/stelligent/mu/tree/develop/examples/elb-https)** - Enable HTTPS on the ALB for an environment
 * **[DNS](https://github.com/stelligent/mu/tree/develop/examples/elb-dns)** - Associate Route53 resource record with ALB for an environment
@@ -44,6 +45,7 @@ Refer to the following for complete details on the configuration of `mu.yml` and
 * **[Environments](https://github.com/stelligent/mu/wiki/Environments)** - managing VPCs, ECS clusters, container instances and ALBs
 * **[Services](https://github.com/stelligent/mu/wiki/Services)** - managing ECS service configuration
 * **[Databases](https://github.com/stelligent/mu/wiki/Databases)** - managing RDS database configuration
+* **[Scheduled Tasks](https://github.com/stelligent/mu/wiki/Scheduled-Tasks)** - managing tasks to be run on a schedule
 * **[Pipelines](https://github.com/stelligent/mu/wiki/Pipelines)** - managing continuous delivery pipelines
 * **[IAM](https://github.com/stelligent/mu/wiki/IAM)** - managing IAM roles that mu uses
 * **[CLI](https://github.com/stelligent/mu/wiki/CLI-Usage)** - details about using the CLI
