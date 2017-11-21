@@ -65,7 +65,22 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] How is the database referenced from our microservice?
 - [ ] How are the URL and credentials passed to mu? What disadvantage does this have? Is there a workaround? (Hint: yes) What is it?
 4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
+- [ ] What are the three approaches? What are the disadvantages of the first two?
+- [ ] What's the benefit of the 'client load balancer' approach?
+- [ ] What needs to be deployed using the 'client load balancer' approach?
+- [ ] What is Consul and what does it do?
+- [ ] What is Zuul and what does it do?
+- [ ] What file is Zuul configured in? How about Consul?
+- [ ] What is the curl command to get a list of all the bananas?
+- [ ] What is the client side load balancer we used? What is the service discovery tool?
+- [ ] How did mu enable service discovery in our microservice environment in this example?
 5. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
+- [ ] Are you locked into mu once the pipeline is up?
+- [ ] Why would you want to run WordPress with mu?
+- [ ] Did you create a new key pair named mu-wordpress or did you change the variable in mu.yml to a key pair you already had?
+- [ ] About how long did it take for the whole pipeline to finish spinning up?
+- [ ] What are some of the things mu is doing behind the scenes in this case? (Hint: answer is in the blog)
+- [ ] What are some of the things AWS CodePipeline and AWS CodeBuild is doing for us?
 
 ### More Hands-on Practice with mu Labs
 
@@ -74,6 +89,10 @@ Check out the labs and see how you feel about them now that you've finished the 
 1. [Lab 1: Run a Spring Boot Microservice on ECS](https://github.com/stelligent/mu-workshop-lab1)
 2. [Lab 2: Add Test Automation (requires Lab 1)](https://github.com/stelligent/mu-workshop-lab2)
 3. [Lab 3: Add Service Discovery (requires Lab 1)](https://github.com/stelligent/mu-workshop-lab3)
+
+### DIY Challenge
+
+Can you mu-ify this application...? (Coming soon)
 
 # Finished?
 If so, you're ready to go out into the world and be a mu master!
