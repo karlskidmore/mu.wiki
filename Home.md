@@ -44,7 +44,8 @@ Check out the the following snippets of `mu.yml` configuration that you can use 
 Refer to the following for complete details on the configuration of `mu.yml` and the cli usage:
 
 * **[Environments](https://github.com/stelligent/mu/wiki/Environments)** - managing VPCs, ECS clusters, container instances and ALBs
-* **[Local Environment Variables](https://github.com/stelligent/mu/wiki/mu-yml-environment-variables)** - using local environment variables with `mu.yml`
+* **[Local Environment Variables](https://github.com/stelligent/mu/wiki/mu-yml-env-variables)** - using local environment variables with `mu.yml`
+
 * **[Services](https://github.com/stelligent/mu/wiki/Services)** - managing ECS service configuration
 * **[Databases](https://github.com/stelligent/mu/wiki/Databases)** - managing RDS database configuration
 * **[Scheduled Tasks](https://github.com/stelligent/mu/wiki/Scheduled-Tasks)** - managing tasks to be run on a schedule
