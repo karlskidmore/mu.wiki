@@ -32,6 +32,7 @@ Check out the the following snippets of `mu.yml` configuration that you can use 
 * **[Databases](https://github.com/stelligent/mu/tree/develop/examples/database)** - Defining databases for a service
 * **[Scheduled Tasks](https://github.com/stelligent/mu/tree/develop/examples/scheduled-tasks)** - Defining commands to be run on a recurring schedule
 * **[Env Variables](https://github.com/stelligent/mu/tree/develop/examples/service-env-vars)** - Defining environment variables for the service
+* **[Local Env Variables](https://github.com/stelligent/mu/tree/develop/examples/mu-yml-env-variables)** - Substituting local environment variables into `mu.yml`
 * **[HTTPS](https://github.com/stelligent/mu/tree/develop/examples/elb-https)** - Enable HTTPS on the ALB for an environment
 * **[DNS](https://github.com/stelligent/mu/tree/develop/examples/elb-dns)** - Associate Route53 resource record with ALB for an environment
 * **[VPC Target](https://github.com/stelligent/mu/tree/develop/examples/vpc-target)** - Targeting an existing VPC for an environment
@@ -43,6 +44,7 @@ Check out the the following snippets of `mu.yml` configuration that you can use 
 Refer to the following for complete details on the configuration of `mu.yml` and the cli usage:
 
 * **[Environments](https://github.com/stelligent/mu/wiki/Environments)** - managing VPCs, ECS clusters, container instances and ALBs
+* **[Local Environment Variables](https://github.com/stelligent/mu/wiki/mu-yaml-environment-variables) - using local environment variables with `mu.yml
 * **[Services](https://github.com/stelligent/mu/wiki/Services)** - managing ECS service configuration
 * **[Databases](https://github.com/stelligent/mu/wiki/Databases)** - managing RDS database configuration
 * **[Scheduled Tasks](https://github.com/stelligent/mu/wiki/Scheduled-Tasks)** - managing tasks to be run on a schedule
