@@ -25,3 +25,5 @@ want to consider a way of controlling this environment via
 the creation of a setenv.sh file.  Otherwise you may have
 difficulties in replicating results from one user or system
 to another.
+
+See the example `mu.yml` in the directory `./examples/mu-yml-env-variables`.
