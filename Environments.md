@@ -11,6 +11,12 @@ Environments are defined to become a target for deploying services to.  Each env
 
 ![Environment Diagram](https://github.com/stelligent/mu/wiki/img/ms-architecture-1.png)
 
+## VPC
+The VPC that mu creates is shown in the diagram below:
+
+![VPC Topology](https://github.com/stelligent/mu/wiki/img/mu-topology-vpc.png)
+
+
 ## Configuration
 ```
 ---
