@@ -96,7 +96,7 @@ Mu-ify this application with the following requirements. (Deploy this applicatio
 Application: [Pet Clinic](https://github.com/spring-projects/spring-petclinic)
 
 Requirements:  
-* Deploy the Pet Clinic using mu
+* Deploy the Pet Clinic using mu.
 * Instead of the local database that Pet Clinic provides, set up a dedicated database for Pet Clinic. The database should be provisioned through mu as well.
 
 Some things to consider:  
