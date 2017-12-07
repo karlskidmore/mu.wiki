@@ -92,7 +92,16 @@ Check out the labs and see how you feel about them now that you've finished the 
 
 ### DIY Challenge
 
-Can you mu-ify this application...? (Coming soon)
+Mu-ify this application with the following requirements. (Deploy this application with mu).  
+Application: [Pet Clinic](https://github.com/spring-projects/spring-petclinic)
+
+Requirements:  
+* Deploy the Pet Clinic using mu.
+* Instead of the local database that Pet Clinic provides, set up a dedicated database for Pet Clinic. The database should be provisioned through mu as well.
+
+Some things to consider:  
+* Depending on your implementation, you may need to use a package manager (such as maven).
+* Depending on your implementation, you may have to edit the mu.yml, buildspec.yml, and/or create a Dockerfile.
 
 # Finished?
 If so, you're ready to go out into the world and be a mu master!
