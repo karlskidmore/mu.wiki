@@ -32,6 +32,9 @@ Yes!  You can target an existing VPC in your `mu.yml`.  Check out the [vpc-targe
 ### Can mu manage a VPN for my VPC?
 Yes!  You can provide CloudFormation in your `mu.yml` to define the VPN.  Check out the [vpn](https://github.com/stelligent/mu/tree/develop/examples/vpn) example to learn more.
 
+### Can I use Fargate?
+Yes!  You can configure your environments to use Fargate inside your `mu.yml`.  Check out the [ecs-fargate](https://github.com/stelligent/mu/tree/develop/examples/ecs-fargate) example to learn more.
+
 ### Can I use mu to deploy my app directly to EC2 instances rather than using Docker and ECS?
 Yes!  You can configure your environments to use EC2 and CodeDeploy rather than ECS inside your `mu.yml`.  Check out the [ec2-provider](https://github.com/stelligent/mu/tree/develop/examples/ec2-provider) example to learn more.
 

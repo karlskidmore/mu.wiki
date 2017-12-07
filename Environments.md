@@ -26,7 +26,7 @@ environments:
 
   # The unique name of the environment  (required)
   - name: acceptance
-    provider: ecs                   # The type of environment to use, ec2 or ecs (default: ecs)
+    provider: ecs                   # The type of environment to use, ec2, ecs, or ecs-fargate (default: ecs)
 
 
     ### Attributes for the ECS container instances

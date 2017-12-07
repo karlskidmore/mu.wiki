@@ -25,6 +25,7 @@ service:
   healthEndpoint: /health            # The endpoint inside the container to determine if the task is healthy (default: /health)
   cpu: 20                            # The number of CPU units to allocate to each task (default: 10)
   memory: 400                        # The amount of memory in MiB to allocate to each task (default: 300)
+  networkMode: bridge                # The networking mode for the task: none, bridge, host, or awsvpc (default: bridge)
   targetCPUUtilization: 80           # The target CPU utilization for autoscaling (default: 75)
   minSize: 1                         # The minimum number of services for autoscaling (default: 1)
   maxSize: 4                         # The maximum number of services for autoscaling (default: 2)
