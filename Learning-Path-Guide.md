@@ -97,11 +97,16 @@ Application: [Pet Clinic](https://github.com/spring-projects/spring-petclinic)
 
 Requirements:  
 * Deploy the Pet Clinic using mu.
-* Instead of the local database that Pet Clinic provides, set up a dedicated database for Pet Clinic. The database should be provisioned through mu as well.
+* Deploy it in a cost effective manner with a highly available database.
+* Ensure the database username and password are encrypted.
 
-Some things to consider:  
-* Depending on your implementation, you may need to use a package manager (such as maven).
-* Depending on your implementation, you may have to edit the mu.yml, buildspec.yml, and/or create a Dockerfile.
+Tips:  
+* Get it working manually and locally before automating the process.
+* Leverage mu's built-in capabilities to define envs, pipelines, and services.
+
+When finished:
+* Use the mu cli to get your pipeline's info, copy the url, and launch it in your browser.
+* It should match what you saw when you ran the app locally.
 
 # Finished?
 If so, you're ready to go out into the world and be a mu master!
