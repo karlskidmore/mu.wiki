@@ -95,16 +95,18 @@ Check out the labs and see how you feel about them now that you've finished the 
 Mu-ify this application with the following requirements. (Deploy this application with mu).  
 Application: [Pet Clinic](https://github.com/spring-projects/spring-petclinic)
 
-Requirements:  
+#### Requirements
+ 
 * Deploy the Pet Clinic using mu.
-* Deploy it in a cost effective manner with a highly available database.
+* Deploy it in a manner that optimizes for cost **and** database reliability and availability.
 * Ensure the database username and password are encrypted.
 
-Tips:  
-* Get it working manually and locally before automating the process.
+#### Tips
+
+* Ensure you get it working manually (i.e. you can launch the application from your web browser) and locally before automating the process.
 * Leverage mu's built-in capabilities to define envs, pipelines, and services.
 
-When finished:
+#### When finished
 * Use the mu cli to get your pipeline's info, copy the url, and launch it in your browser.
 * It should match what you saw when you ran the app locally.
 
