@@ -98,12 +98,12 @@ Application: [Pet Clinic](https://github.com/spring-projects/spring-petclinic)
 #### Requirements
  
 * Deploy the Pet Clinic using mu.
-* Deploy it in a manner that optimizes for cost **and** database reliability and availability.
+* Deploy it in a manner that optimizes for cost **and** database reliability/availability.
 * Ensure the database username and password are encrypted.
 
 #### Tips
 
-* Ensure you get it working manually (i.e. you can launch the application from your web browser) and locally before automating the process.
+* Ensure you get it working manually and locally (i.e. you can launch the application from your web browser) before automating the process.
 * Leverage mu's built-in capabilities to define envs, pipelines, and services.
 
 #### When finished
