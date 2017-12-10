@@ -57,7 +57,7 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] After running the clean up commands, look at CloudFormation. Are there any remaining CloudFormation stacks? What are they?
 2. [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
 - [ ] Continuous Delivery helps go to production faster. What else does it do?
-- [ ] How does mu enable Continuous Delivery? What AWS service is involved with it?
+- [ ] How does mu enable Continuous Delivery? Which AWS services help enable Continuous Delivery?
 - [ ] What file do we manipulate to install Newman and run our tests automatically? What AWS service uses this file?
 - [ ] Why did we choose an image that has Node.js? What file do we add the image to? What AWS service uses this file?
 - [ ] What happens when you commit and push to git?
