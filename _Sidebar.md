@@ -15,4 +15,5 @@
  * [Custom CloudFormation](Custom-CloudFormation)
  * [Traditional Infrastructure](Traditional-Infrastructure)
  * [Versions](Versions)
+ * [Learning Path Guide](Learning-Path-Guide)
 * [Contributing](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md)

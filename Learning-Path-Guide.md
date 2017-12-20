@@ -57,7 +57,7 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] After running the clean up commands, look at CloudFormation. Are there any remaining CloudFormation stacks? What are they?
 2. [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
 - [ ] Continuous Delivery helps go to production faster. What else does it do?
-- [ ] How does mu enable Continuous Delivery? What AWS service is involved with it?
+- [ ] How does mu enable Continuous Delivery? Which AWS services help enable Continuous Delivery?
 - [ ] What file do we manipulate to install Newman and run our tests automatically? What AWS service uses this file?
 - [ ] Why did we choose an image that has Node.js? What file do we add the image to? What AWS service uses this file?
 - [ ] What happens when you commit and push to git?
@@ -95,13 +95,20 @@ Check out the labs and see how you feel about them now that you've finished the 
 Mu-ify this application with the following requirements. (Deploy this application with mu).  
 Application: [Pet Clinic](https://github.com/spring-projects/spring-petclinic)
 
-Requirements:  
+#### Requirements
+ 
 * Deploy the Pet Clinic using mu.
-* Instead of the local database that Pet Clinic provides, set up a dedicated database for Pet Clinic. The database should be provisioned through mu as well.
+* Deploy it in a manner that optimizes for cost **and** database reliability/availability.
+* Ensure the database username and password are encrypted.
 
-Some things to consider:  
-* Depending on your implementation, you may need to use a package manager (such as maven).
-* Depending on your implementation, you may have to edit the mu.yml, buildspec.yml, and/or create a Dockerfile.
+#### Tips
+
+* Ensure you get it working manually and locally (i.e. you can launch the application from your web browser) before automating the process.
+* Leverage mu's built-in capabilities to define envs, pipelines, and services.
+
+#### When finished
+* Use the mu cli to get your pipeline's info, copy the url, and launch it in your browser.
+* It should match what you saw when you ran the app locally.
 
 # Finished?
 If so, you're ready to go out into the world and be a mu master!
