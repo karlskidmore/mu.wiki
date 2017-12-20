@@ -49,6 +49,10 @@ service:
         acpt:  10.0.0.1:3306
         prod: 10.0.100.5:3306
 
+  kmsKey:
+    acceptance: arn:aws....                       # The ARN of the KMS key to use for the service
+    production: arn:aws....                       # The ARN of the KMS key to use for the service
+
   ### Custom tags for the stacks
   tags:
     FOO: bar                    # Create a tag with key `FOO` and value `bar`
