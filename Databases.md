@@ -30,6 +30,10 @@ service:
       masterUsername: admin                     # RDS master username (default: admin)
       allocatedStorage: 100                     # Storage requirement (in GB) (default: none)
 
+      kmsKey:
+        acceptance: arn:aws....                 # The ARN of the KMS key to use for the database
+        production: arn:aws....                 # The ARN of the KMS key to use for the database
+
       ### Custom tags for the stacks
       tags:
         FOO: bar                    # Create a tag with key `FOO` and value `bar`
