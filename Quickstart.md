@@ -30,6 +30,18 @@ COPY index.html /usr/share/nginx/html/index.html
 ```
 
 * Initialize the `mu.yml` and `buildspec.yml` files: `mu init --port 80 --env`
+* Update the `mu.yml` to use `/` for the `healthEndpoint`:
+
+```
+service:
+  name: extension
+  port: 80
+  healthEndpoint: /
+  pathPatterns:
+  - /*
+  pipeline:
+
+```
 * Commit and push: `git add --all && git commit -m "mu init" && git push`
 * Create the pipeline: `mu pipeline up`
 * Enter your GitHub Token when prompted (creation of OAuth GitHub token guide [here](https://github.com/stelligent/devops-essentials/wiki/Prerequisites#create-an-oauth-token-in-github))
