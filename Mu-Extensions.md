@@ -1,6 +1,6 @@
 # About Mu Extensions
 
-Extensions provide additional features in mu that are not provided in mu's core.
+Extensions provide additional features in mu that are not provided in mu's core service.
 
 ## Public Extensions
 
