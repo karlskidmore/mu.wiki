@@ -4,11 +4,11 @@ Extensions provide additional features in mu that are not provided in mu's core 
 
 ## Public Extensions
 
-Public extensions use native AWS services, and for whatever reason, are not included in mu's core service. These extensions are available to everyone to use.
+Public extensions are not part of the mu core platform but can be used to extend capabilities of the platform using the `extensions` section of a `mu.yml` file.
 
 ## Private Extensions
 
-Although not yet implemented, private extensions will use non-native AWS services, such as MongoDB. Private extensions will also require IAM roles/permissions, and may be more restricted on who can use them.
+Private extensions behave the same way as public extensions but require credentials in order to execute them.
 
 # List of Available Extensions:
 
