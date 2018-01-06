@@ -111,3 +111,5 @@ version: '1.0'          # version of extension
 ## use 'templateUpdateMode: replace' to completely replace a template
 templateUpdateMode: merge
 ```
+
+**WARNING**: do not use the short for for intrinsic functions (e.g. use `Fn::Sub`, not `!Sub`).  The `!` is a YAML tag and is not able to survive deserialization and serialization.
