@@ -71,6 +71,9 @@ service:
 
 # Undeploy the service from an environment
 > mu service undeploy <environment_name> [<service_name>]
+
+# Execute commands on the ECS cluster
+> mu service exec [-s <service_name>] <environment_name> <command> 
 ```
 
 
