@@ -112,4 +112,32 @@ version: '1.0'          # version of extension
 templateUpdateMode: merge
 ```
 
+## FAQ
+How do I declare the correct IAM permissions for my mu extension?
+
+How do I find the mu's existing CloudFormation assets and how do I merge template content?
+
+https://github.com/stelligent/mu/tree/master/templates/assets
+
+What is the purpose of the `mu-extensions.yml` file and how do I create one?
+
+How do I release an extension on GitHub
+
+How do I refer to the extension from within the `mu.yml`?
+
+How do I use dry run to get the environment names?
+
+How do I refer to environment names within the `mu.yml`?
+
+How do I pass in parameters to the extension within the `mu.yml`?
+
+How do I test the mu extension by starting with a baseline mu example? 
+
+How do I use multiple extensions in the same `mu.yml`?
+
+What is the suggested GitHub repository naming convention for a mu extension?
+
+What is the suggested parameter naming convention for a mu extension (CloudFormation template)?
+
+
 **WARNING**: do not use the short for for intrinsic functions (e.g. use `Fn::Sub`, not `!Sub`).  The `!` is a YAML tag and is not able to survive deserialization and serialization.
