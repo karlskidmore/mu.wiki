@@ -13,7 +13,7 @@ Private extensions behave the same way as public extensions but require addition
 # List of Available Extensions:
 
 * **cfn_nag** - Add [cfn_nag](https://github.com/stelligent/cfn_nag) static analysis of your CloudFormation templates to your pipeline [[stelligent/mu-cfn_nag](https://github.com/stelligent/mu-cfn_nag)]
-* **guardduty** - Enable [Amazon GuardDuty](https://aws.amazon.com/guardduty/) for your VPC [[stelligent/mu-guardduty](https://github.com/stelligent/mu-guardduty]
-* **cloudfront** - Create a CloudFront distribution in front of your ALB [[stelligent/mu-cloudfront](https://github.com/stelligent/mu-cloudfront]
-* **mongodb** - Add support for defining a MongoDB for your service [[stelligent/mu-mongodb](https://github.com/stelligent/mu-mongodb]
+* **guardduty** - Enable [Amazon GuardDuty](https://aws.amazon.com/guardduty/) for your VPC [[stelligent/mu-guardduty](https://github.com/stelligent/mu-guardduty)]
+* **cloudfront** - Create a CloudFront distribution in front of your ALB [[stelligent/mu-cloudfront](https://github.com/stelligent/mu-cloudfront)]
+* **mongodb** - Add support for defining a MongoDB for your service [[stelligent/mu-mongodb](https://github.com/stelligent/mu-mongodb)]
 
