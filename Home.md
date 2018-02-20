@@ -48,7 +48,7 @@ Implementation | Description
 [Sinatra](https://github.com/stelligent/munatra)| Demonstration of deploying Sinatra application 
 [Rails](https://github.com/cplee/hello-rails) | Demonstration of deploying Rails application
 [ASP.NET Core 2.0](https://github.com/cplee/hello-aspdotnet) | Running .NET on ECS
-[Spring Boot]() | Running Spring Boot on ECS
+[Spring Boot](https://github.com/stelligent/banana-service) | Running Spring Boot on ECS
 [NGINX](https://github.com/stelligent/mu-demo) | Simple webserver on ECS 
 [DynamoDB](https://github.com/stelligent/mu-ref-dynamodb) | Service that uses a private DynamoDB extension 
 [SPA](https://github.com/stelligent/mu-ref-spa) | Single-page Application with CloudFront 
