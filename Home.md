@@ -47,7 +47,7 @@ Implementation | Description
 [Wordpress](https://github.com/stelligent/mu-wordpress) | Demonstration of deploying PHP application with database
 [Sinatra](https://github.com/stelligent/munatra)| Demonstration of deploying Sinatra application 
 [Rails](https://github.com/cplee/hello-rails) | Demonstration of deploying Rails application
-[ASP.NET Core 2.0]() | Running .NET on ECS
+[ASP.NET Core 2.0](https://github.com/cplee/hello-aspdotnet) | Running .NET on ECS
 [Spring Boot]() | Running Spring Boot on ECS
 [NGINX](https://github.com/stelligent/mu-demo) | Simple webserver on ECS 
 [DynamoDB](https://github.com/stelligent/mu-ref-dynamodb) | Service that uses a private DynamoDB extension 
