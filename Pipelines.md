@@ -44,6 +44,10 @@ service:
         disabled: false                         # Disable the production stage of the pipeline (default: false)
         environment: production                 # The environment name to deploy to for production (default: production)
 
+      notify:                                   # List of email addresses to notify on pipeline results
+      - joe@getmu.io
+      - bob@getmu.io
+
       kmsKey: arn:aws....                       # The ARN of the KMS key to use for the pipeline
 
       ### Custom tags for the stacks
