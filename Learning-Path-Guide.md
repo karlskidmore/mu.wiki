@@ -111,5 +111,11 @@ Application: [Pet Clinic](https://github.com/spring-projects/spring-petclinic)
 * Use the mu cli to get your pipeline's info, copy the url, and launch it in your browser.
 * It should match what you saw when you ran the app locally.
 
+### ECS Workshop from AWS
+
+Developed by engineers at AWS, this [workshop](https://ecsworkshop.com/) is designed to educate engineers that might not be familiar with Fargate, ECS, and possibly even Docker container workflow.
+
+See [ECS Workshop](https://ecsworkshop.com/)
+
 # Finished?
 If so, you're ready to go out into the world and be a mu master!
