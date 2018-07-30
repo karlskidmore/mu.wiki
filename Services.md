@@ -40,7 +40,7 @@ service:
   hostPatterns:
     - my-service.*
 
-  # The priority for resolving the pathPatterns from the ALB (between 1 and 99999)
+  # The priority for resolving the pathPatterns from the ALB (between 1 and 50000)
   priority: 25
 
   # Environment variables

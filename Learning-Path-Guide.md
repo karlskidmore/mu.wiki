@@ -87,8 +87,9 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 Check out the labs and see how you feel about them now that you've finished the blogs. If it looks like they'd be challenging, go through them.
 
 1. [Lab 1: Run a Spring Boot Microservice on ECS](https://github.com/stelligent/mu-workshop-lab1)
-2. [Lab 2: Add Test Automation (requires Lab 1)](https://github.com/stelligent/mu-workshop-lab2)
-3. [Lab 3: Add Service Discovery (requires Lab 1)](https://github.com/stelligent/mu-workshop-lab3)
+1. [Lab 2: Add Test Automation (requires Lab 1)](https://github.com/stelligent/mu-workshop-lab2)
+1. [Lab 3: Add Service Discovery (requires Lab 1)](https://github.com/stelligent/mu-workshop-lab3)
+1. [ECS Workshop from AWS](https://ecsworkshop.com/)
 
 ### DIY Challenge
 
@@ -109,6 +110,12 @@ Application: [Pet Clinic](https://github.com/spring-projects/spring-petclinic)
 #### When finished
 * Use the mu cli to get your pipeline's info, copy the url, and launch it in your browser.
 * It should match what you saw when you ran the app locally.
+
+### ECS Workshop from AWS
+
+Developed by engineers at AWS, this [workshop](https://ecsworkshop.com/) is designed to educate engineers that might not be familiar with Fargate, ECS, and possibly even Docker container workflow.
+
+See [ECS Workshop](https://ecsworkshop.com/)
 
 # Finished?
 If so, you're ready to go out into the world and be a mu master!
