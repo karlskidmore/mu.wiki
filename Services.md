@@ -29,6 +29,7 @@ service:
   targetCPUUtilization: 80           # The target CPU utilization for autoscaling (default: 75)
   minSize: 1                         # The minimum number of services for autoscaling (default: 1)
   maxSize: 4                         # The maximum number of services for autoscaling (default: 2)
+  deploymentStrategy: blue_green     # The strategy for deploying new images: blue_green, rolling, replace (default: blue_green)
 
   # The paths to match on in the ALB and route to this service.  Leave blank to not create an ALB target group for this service (default: none)
   pathPatterns:
