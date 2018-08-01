@@ -58,7 +58,8 @@ environments:
 
     ### Attributes for Service Discovery
     discovery:
-      provider: consul              # Which provider to use for service discovery.  Currently, only consul is supported (default: none)
+      provider: route53              # Which provider to use for service discovery: consul or route53  (default: route53)
+      name: acceptance.mu.local      # What namespace to use for service discovery (default <environment>.<namespace>.local)
 
     ### Attributes for the VPC to target.  If not defined, a VPC will be created. (default: none)
     vpcTarget:
