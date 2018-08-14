@@ -1,27 +1,18 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
-Service discovery is enabled via [Consul](https://www.consul.io/).  When enabled, a Consul cluster is created in its own CloudFormation stack and referenced from the environment.  When enabled, [Registrator](http://gliderlabs.com/registrator/latest/) is run as a task on each ECS instance and automatically registers each service with the consul cluster.
+Service discovery is enabled via [ECS Service Discovery](https://github.com/stelligent/mu/wiki/Service-Discovery).  Each service is registered with a Route53 Service Discovery namespace.
 
 # Configuration
 
 ```
 environments:
-  - name: dev-with-service-discovery
-    cluster:
-      maxSize: 2
-      keyName: my-keypair
+  - name: acceptance 
     discovery:
-      provider: consul
+      provider: route53              # Which provider to use for service discovery: `route53` is currently the only supported provider (default: route53)
+      name: acceptance.mu.local      # What namespace to use for service discovery (default <environment>.<namespace>.local)
 ```
 
-# Consul UI
+When a service named `foo` is deployed into the environment in the example configuration above, `SRV` and `A` records would be created named `foo.acceptance.mu.local` for each task that is created to run the service.  Additionally, an environment variable is automatically added to the ECS task named `_SERVICE_DISCOVERY_NAME` that contains the `acceptance.mu.local` namespace name for use by the application when resolving other services in the same namespace.
 
-An internal ELB is created to serve the UI of the consul servers.  To access it, you'll need to specify a `keyName` and then ssh into your bastion host with proxy support:
-
-```
-ssh -D 8080 ec2-user@<bastion-ip-address>
-```
-
-You can then access the UI using `127.0.0.1:8080` for your SOCKS5 proxy.
-
+The default `TTL` for the resource records is `60` seconds, but can be changed by setting `discoveryTTL` under the `service:` in mu.yml.

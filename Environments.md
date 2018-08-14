@@ -4,7 +4,6 @@
 Environments are defined to become a target for deploying services to.  Each environment is a CloudFormation stack consisting of the following resources:
 
 * **VPC** – To provide the network infrastructure to launch the ECS container instances into. Optionally, you can target an existing VPC.
-* **Consul Cluster** - A cluster of consul servers (in ECS and ASG)
 * **ECS Cluster** – The cluster that the services will be deployed into.
 * **Auto Scaling Group** – To manage the ECS container instances that contain the compute resources for running the containers.  Auto scaling policies will be defined based on memory entitlements in the cluster.
 * **Application Load Balancer** – To provide load balancing for the microservices running in containers.
@@ -58,7 +57,7 @@ environments:
 
     ### Attributes for Service Discovery
     discovery:
-      provider: route53              # Which provider to use for service discovery: consul or route53  (default: route53)
+      provider: route53              # Which provider to use for service discovery: `route53` is currently the only supported provider (default: route53)
       name: acceptance.mu.local      # What namespace to use for service discovery (default <environment>.<namespace>.local)
 
     ### Attributes for the VPC to target.  If not defined, a VPC will be created. (default: none)
