@@ -7,6 +7,7 @@ Check out the following pages for details on specific subcommands:
 * **[Services](https://github.com/stelligent/mu/wiki/Services#commands)** - managing ECS service configuration
 * **[Databases](https://github.com/stelligent/mu/wiki/Databases#commands)** - managing RDS configuration
 * **[Pipelines](https://github.com/stelligent/mu/wiki/Pipelines#commands)** - managing continuous delivery pipelines
+* **[Validate](https://github.com/stelligent/mu/wiki/Validate#commands)** - validate mu.yml configuration file
 
 The following args are available on all subcommands:
 
@@ -32,6 +33,8 @@ The following args are available on all subcommands:
 # Use a different namespace for your cloudformation stacks (default: "mu")
 > mu -n foo ...
 
+# Validate mu.yaml
+> mu validate
 ```
 
 
