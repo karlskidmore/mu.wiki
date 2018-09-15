@@ -1,8 +1,10 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# mu environment variables
+
 `mu` allows users to refer to local environment variables within `mu.yml`,
-using the special syntax: 
+using the special syntax:
 
   `${env:XXXXXX}`
 
@@ -17,7 +19,7 @@ Although this feature is originally envisioned as being used for
 yaml values (after the `:` character), there may also be an
 occasional use for yaml keys.  As implemented, the environment
 variable substitution occurs on a line-by-line basis during
-the parsing of the mu.yml.  
+the parsing of the mu.yml.
 
 NOTE: This effectively makes the environment an input to `mu`
 itself, so if you use this feature extensively, you probably

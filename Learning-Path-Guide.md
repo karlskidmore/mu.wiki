@@ -1,12 +1,14 @@
 # Introduction
-This is a guide on how to approach learning [mu](https://getmu.io/).  
-If you follow this, you will be a mu master in no time at all!  
+
+This is a guide on how to approach learning [mu](https://getmu.io/).
+If you follow this, you will be a mu master in no time at all!
 For any mu-specific technical questions, check out the [mu wiki](https://github.com/stelligent/mu/wiki).
 
-# The Path to Becoming a mu Master
+## The Path to Becoming a mu Master
 
 ## AWS CloudFormation (cfn)
-Get a basic idea of what [AWS CloudFormation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) does by watching the [3 minute long introductory video](https://aws.amazon.com/cloudformation/).  
+
+Get a basic idea of what [AWS CloudFormation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) does by watching the [3 minute long introductory video](https://aws.amazon.com/cloudformation/).
 Go through the official AWS CloudFormation [Getting Started guide](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/GettingStarted.html).
 
 Do you understand:
@@ -24,6 +26,7 @@ Are you able to:
 1. Listen to the [mu podcast](https://stelligent.com/2017/07/20/devops-on-aws-radio-mu-devops-on-aws-tool-episode-10/)
 
 Can you answer these questions from the podcast:
+
 - [ ] What is mu and what problem does it solve? What are its benefits?
 - [ ] How does someone use mu (including prereqs)?
 - [ ] What types of programming languages and platforms are supported?
@@ -32,9 +35,10 @@ Can you answer these questions from the podcast:
 - [ ] Does mu support non-AWS implementations?
 - [ ] What does mu install on my AWS account?
 
-2. Watch the [mu video example](https://stelligent.com/2017/07/28/screencast-full-stack-devops-on-aws-tool/)
+1. Watch the [mu video example](https://stelligent.com/2017/07/28/screencast-full-stack-devops-on-aws-tool/)
 
 Can you answer these questions from the video:
+
 - [ ] What command line command allows you to view and follow along with the logs of the pipeline?
 - [ ] What command allows you to view a list of your mu environments?
 - [ ] What are the different stages in Casey's CodePipeline pipeline? (Hint: the first one is 'Source')
@@ -55,25 +59,25 @@ Go through the [mu blogs](https://stelligent.com/category/mu/).
 - [ ] If I had an environment called 'FooBar', what would the command be to view that environment's information?
 - [ ] What commands clean up the resources you've made?
 - [ ] After running the clean up commands, look at CloudFormation. Are there any remaining CloudFormation stacks? What are they?
-2. [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
+1. [Microservice testing with mu: injecting quality into the pipeline](https://stelligent.com/2017/04/27/mu-testing-continuous-delivery/)
 - [ ] Continuous Delivery helps go to production faster. What else does it do?
 - [ ] How does mu enable Continuous Delivery? Which AWS services help enable Continuous Delivery?
 - [ ] What file do we manipulate to install Newman and run our tests automatically? What AWS service uses this file?
 - [ ] Why did we choose an image that has Node.js? What file do we add the image to? What AWS service uses this file?
 - [ ] What happens when you commit and push to git?
-3. [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
+1. [Microservice databases with mu](https://stelligent.com/2017/05/09/microservice-databases-with-mu/)
 - [ ] How is the database referenced from our microservice?
 - [ ] How are the URL and credentials passed to mu? What disadvantage does this have? Is there a workaround? (Hint: yes) What is it?
-4. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
+1. [Service discovery for microservices with mu](https://stelligent.com/2017/05/18/mu-service-discovery-for-microservices/)
 - [ ] What are the three approaches? What are the disadvantages of the first two?
 - [ ] What's the benefit of the 'client load balancer' approach?
 - [ ] What needs to be deployed using the 'client load balancer' approach?
 - [ ] What is Zuul and what does it do?
-- [ ] What file is Zuul configured in? 
+- [ ] What file is Zuul configured in?
 - [ ] What is the curl command to get a list of all the bananas?
 - [ ] What is the client side load balancer we used? What is the service discovery tool?
 - [ ] How did mu enable service discovery in our microservice environment in this example?
-5. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
+1. [WordPress, Mu, and You](https://stelligent.com/2017/06/08/wordpress-mu-and-you/)
 - [ ] Are you locked into mu once the pipeline is up?
 - [ ] Why would you want to run WordPress with mu?
 - [ ] Did you create a new key pair named mu-wordpress or did you change the variable in mu.yml to a key pair you already had?
@@ -92,23 +96,24 @@ Check out the labs and see how you feel about them now that you've finished the 
 
 ### DIY Challenge
 
-Mu-ify this application with the following requirements. (Deploy this application with mu).  
+Mu-ify this application with the following requirements. (Deploy this application with mu).
 Application: [Pet Clinic](https://github.com/spring-projects/spring-petclinic)
 
 #### Requirements
- 
-* Deploy the Pet Clinic using mu.
-* Deploy it in a manner that optimizes for cost **and** database reliability/availability.
-* Ensure the database username and password are encrypted.
+
+- Deploy the Pet Clinic using mu.
+- Deploy it in a manner that optimizes for cost **and** database reliability/availability.
+- Ensure the database username and password are encrypted.
 
 #### Tips
 
-* Ensure you get it working manually and locally (i.e. you can launch the application from your web browser) before automating the process.
-* Leverage mu's built-in capabilities to define envs, pipelines, and services.
+- Ensure you get it working manually and locally (i.e. you can launch the application from your web browser) before automating the process.
+- Leverage mu's built-in capabilities to define envs, pipelines, and services.
 
 #### When finished
-* Use the mu cli to get your pipeline's info, copy the url, and launch it in your browser.
-* It should match what you saw when you ran the app locally.
+
+- Use the mu cli to get your pipeline's info, copy the url, and launch it in your browser.
+- It should match what you saw when you ran the app locally.
 
 ### ECS Workshop from AWS
 
@@ -116,5 +121,8 @@ Developed by engineers at AWS, this [workshop](https://ecsworkshop.com/) is desi
 
 See [ECS Workshop](https://ecsworkshop.com/)
 
-# Finished?
+<!-- markdownlint-disable MD026 -->
+
+## Finished?
+
 If so, you're ready to go out into the world and be a mu master!

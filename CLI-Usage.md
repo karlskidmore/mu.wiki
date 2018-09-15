@@ -1,6 +1,8 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# CLI usage
+
 Check out the following pages for details on specific subcommands:
 
 * **[Environments](https://github.com/stelligent/mu/wiki/Environments#commands)** - managing VPCs, ECS clusters, container instances and ALBs
@@ -11,7 +13,7 @@ Check out the following pages for details on specific subcommands:
 
 The following args are available on all subcommands:
 
-```
+```bash
 # Path to mu config
 > mu -c path/to/mu.yml ...
 
@@ -36,5 +38,3 @@ The following args are available on all subcommands:
 # Validate mu.yaml
 > mu validate
 ```
-
-

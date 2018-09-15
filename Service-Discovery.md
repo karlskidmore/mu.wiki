@@ -1,13 +1,15 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# Service Discovery
+
 Service discovery is enabled via [ECS Service Discovery](https://github.com/stelligent/mu/wiki/Service-Discovery).  Each service is registered with a Route53 Service Discovery namespace.
 
 # Configuration
 
-```
+```yaml
 environments:
-  - name: acceptance 
+  - name: acceptance
     discovery:
       provider: route53              # Which provider to use for service discovery: `route53` is currently the only supported provider (default: route53)
       name: acceptance.mu.local      # What namespace to use for service discovery (default <environment>.<namespace>.local)
