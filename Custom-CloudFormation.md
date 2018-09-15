@@ -1,9 +1,11 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# Custom CloudFormation
+
 Anytime mu manages AWS resources, it is done via a CloudFormation template.  To preview the template without actually making any changes in your AWS account, add the `--dryrun` or `-d` flag.  For example:
 
-```
+```bash
 > mu -d env up acceptance
 Upserting VPC environment 'acceptance' ...
   DRYRUN: Skipping create of stack named 'mu-vpc-acceptance'.  Template and parameters written to '/tmp/mu-cloudformation'
@@ -17,7 +19,7 @@ You can then view the CloudFormation templates and the parameter files passed in
 
 You can customize the generated CloudFormation by adding a `templates` section to your mu.yml file.  Additionally, you can override the tags applied to the stacks and the parameters used by the stacks via the `tags:` and `parameters:` sections respectively.  The [custom-cloudformation](https://github.com/stelligent/mu/blob/develop/examples/custom-cloudformation) example in the GitHub repo provides a good demonstration:
 
-```
+```yaml
 environments:
   - name: example
 
@@ -57,13 +59,13 @@ tags:
 
 In this example, the `mu-cluster-example` stack will be updated to include an additional security group named `ExtraSG`.  Additionally, the existing resource that mu creates named `ContainerInstances` will be modified to include the additional security group.
 
-
 **WARNING**: do not use the short for for intrinsic functions (e.g. use `Fn::Sub`, not `!Sub`).  The `!` is a YAML tag and is not able to survive deserialization and serialization.
 
 # Handling Arrays
+
 By default, arrays are *merged* by concatenating them together.  In some cases, you may want to replace an entire array.  This can be done with `Fn::Replace`:
 
-```
+```yaml
       ...
 
       ContainerInstances:
@@ -75,7 +77,7 @@ By default, arrays are *merged* by concatenating them together.  In some cases, 
 
 Additionally, if you want to merge values in a array, consider `Fn::Splice`:
 
-```
+```yaml
     ...
 
     Actions:
@@ -86,12 +88,11 @@ Additionally, if you want to merge values in a array, consider `Fn::Splice`:
           - RunOrder: 20    # set the `RunOrder` for index `2`
 ```
 
-
-
 # Extensions
+
 You can share custom CloudFormation via extensions.  The [extension](https://github.com/stelligent/mu/blob/develop/examples/extension) example in the GitHub repo provides a good demonstration:
 
-```
+```yaml
 ## Supported URL can be:
 ##  - relative path to a directory, zipball or tarball
 ##  - s3 URL to zipball or tarball
@@ -104,7 +105,7 @@ extensions:
 
 You can optionally specify a `mu-extension.yml` file in the root of your extension:
 
-```
+```yaml
 name: bucket            # name of extension
 version: '1.0'          # version of extension
 
@@ -113,7 +114,9 @@ templateUpdateMode: merge
 ```
 
 ## Blog
+
 See [Create extensions for the mu DevOps on AWS framework](https://stelligent.com/2018/01/31/create-extensions-for-the-mu-devops-on-aws-framework/)
 
 ## WARNING
+
 **WARNING**: do not use the short form for intrinsic functions (e.g. use `Fn::Sub`, not `!Sub`).  The `!` is a YAML tag and is not able to survive deserialization and serialization.

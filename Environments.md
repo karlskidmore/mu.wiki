@@ -1,6 +1,8 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# Environments
+
 Environments are defined to become a target for deploying services to.  Each environment is a CloudFormation stack consisting of the following resources:
 
 * **VPC** – To provide the network infrastructure to launch the ECS container instances into. Optionally, you can target an existing VPC.
@@ -11,13 +13,14 @@ Environments are defined to become a target for deploying services to.  Each env
 ![Environment Diagram](https://github.com/stelligent/mu/wiki/img/ms-architecture-1.png)
 
 ## VPC
+
 The VPC that mu creates is shown in the diagram below:
 
 ![VPC Topology](https://github.com/stelligent/mu/wiki/img/mu-topology-vpc.png)
 
-
 ## Configuration
-```
+
+```yaml
 ---
 
 ### Define a list of environments
@@ -74,7 +77,8 @@ environments:
 ```
 
 ## Commands
-```
+
+```bash
 # List all environments
 > mu env list
 
@@ -90,4 +94,3 @@ environments:
 # Terminate an environment
 > mu env terminate <environment_name>
 ```
-
