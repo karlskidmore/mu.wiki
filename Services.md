@@ -1,6 +1,8 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# Services
+
 Services are first pushed to an ECR repository and then deployed to a specific environment.  Each service is a CloudFormation stack consisting of the following resources:
 
 * **Task Definition** – An ECS task definition referencing the image and tag in the ECR repo.
@@ -11,7 +13,8 @@ Services are first pushed to an ECR repository and then deployed to a specific e
 ![Service Diagram](https://github.com/stelligent/mu/wiki/img/ms-architecture-2.png)
 
 ## Configuration
-```
+
+```yaml
 ---
 
 ### Define the service for this repo
@@ -57,7 +60,8 @@ service:
 ```
 
 ## Commands
-```
+
+```bash
 # Show details about a specific service (Which versions in which environments, pipeline status)
 > mu service show [<service_name>]
 
@@ -74,7 +78,5 @@ service:
 > mu service undeploy <environment_name> [<service_name>]
 
 # Execute commands on the ECS cluster
-> mu service exec [-s <service_name>] <environment_name> <command> 
+> mu service exec [-s <service_name>] <environment_name> <command>
 ```
-
-

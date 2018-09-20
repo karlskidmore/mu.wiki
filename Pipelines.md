@@ -1,6 +1,8 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# Pipelines
+
 A pipeline can be created for each service that consists of the following steps:
 
 * **Source** - Retrieve source from GitHub for a specific branch.  Triggered on each commit.
@@ -12,11 +14,12 @@ A pipeline can be created for each service that consists of the following steps:
 <a href="https://github.com/stelligent/mu/wiki/img/ms-pipeline-1.png"><img src="https://github.com/stelligent/mu/wiki/img/ms-pipeline-1.png" width="110"></a>
 
 ## Test Automation
+
 Define your tests in the form of CodeBuild projects.  Simply create a file named `buildspec-test.yml` and a file named `buildspec-prod.yml` in your repo with the actions you'd like to take for validating the application.  Additionally, you can control the CodeBuild image via the `image` attribute under the `service.pipeline.acceptance` in the mu.yml file.  An example is available in the [mu GitHub repo](https://github.com/stelligent/mu/blob/develop/examples/pipeline-newman).
 
-
 ## Configuration
-```
+
+```yaml
 ---
 service:
 
@@ -57,7 +60,8 @@ service:
 ```
 
 ## Commands
-```
+
+```bash
 # List the pipelines
 > mu pipeline list
 
@@ -70,5 +74,3 @@ service:
 # Terminate the pipeline
 > mu pipeline terminate [<service_name>]
 ```
-
-

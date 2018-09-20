@@ -1,6 +1,8 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# Identity and Access Management (IAM)
+
 By default, `mu` will manage the IAM roles it needs to manage all resources in your account.  However, this assumes that whoever is `mu` has administrative access to the AWS account.  If you'd like to manage the IAM roles outside of `mu`, then you just need to provide the ARNs of the roles that you have created so that `mu` can use them.
 
 First, tell `mu` that it doesn't need to manage roles by either:

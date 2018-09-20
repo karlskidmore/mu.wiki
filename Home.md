@@ -1,6 +1,8 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# mu
+
 Amazon ECS (EC2 Container Service) provides an excellent platform for deploying microservices as containers.  The challenge however is that there is a significant learning curve for microservice developers to deploy their applications in an efficient manner.  Specifically, they must learn to use CloudFormation to orchestrate the management of ECS, ECR, EC2, ELB, VPC, and IAM resources.  Additionally, tools like CodeBuild and CodePipeline must be mastered to create a continuous delivery pipeline for their microservices.
 
 To address these challenges, this tool was created to simplify the declaration and administration of the AWS resources necessary to support microservices.  Similar to how the [Serverless Framework](https://serverless.com/) improved the developer experience of Lambda and API Gateway, this tool makes it easier for developers to use ECS as a microservices platform.
@@ -10,11 +12,13 @@ The `mu` tool uses CloudFormation stacks to manage all resources it creates.  Ad
 ![Architecture Diagram](https://github.com/stelligent/mu/wiki/img/mu-architecture.gif)
 
 # Demo
+
 Watch the 90 second demo below to see mu in action!
 
 ![Demo](https://github.com/stelligent/mu/wiki/quickstart/mu-quickstart.gif)
 
 # Getting Started
+
 Install latest version to /usr/local/bin (or for additional options, see [wiki](https://github.com/stelligent/mu/wiki/Installation)):
 
 ```bash
@@ -24,6 +28,7 @@ curl -s https://getmu.io/install.sh | sh
 Assuming your project already has a Dockerfile, you can initialize your mu.yml file with: `mu init`.  More details available in the [quickstart](https://github.com/stelligent/mu/wiki/Quickstart).
 
 # Examples
+
 Check out the the following snippets of `mu.yml` configuration that you can use in your own project:
 
 * **[Basic](https://github.com/stelligent/mu/tree/develop/examples/basic)** - Simple website with continuous delivery pipeline deploying to dev and prod environments
@@ -44,18 +49,19 @@ Check out the the following snippets of `mu.yml` configuration that you can use 
 Implementation | Description
 ---------- | ------------
 [Wordpress](https://github.com/stelligent/mu-wordpress) | Demonstration of deploying PHP application with database
-[Sinatra](https://github.com/stelligent/munatra)| Demonstration of deploying Sinatra application 
+[Sinatra](https://github.com/stelligent/munatra)| Demonstration of deploying Sinatra application
 [Rails](https://github.com/cplee/hello-rails) | Demonstration of deploying Rails application
 [ASP.NET Core 2.0](https://github.com/cplee/hello-aspdotnet) | Running .NET on ECS
 [Spring Boot](https://github.com/stelligent/banana-service) | Running Spring Boot on ECS
-[NGINX](https://github.com/stelligent/mu-demo) | Simple webserver on ECS 
-[DynamoDB](https://github.com/stelligent/mu-ref-dynamodb) | Service that uses a private DynamoDB extension 
-[SPA](https://github.com/stelligent/mu-ref-spa) | Single-page Application with CloudFront 
-[EC2](https://github.com/cplee/hello-ec2) | Deploying VPC, EC2 instances, ALB, and RDS instances without configuring or deploying an application 
-[Node.js](https://github.com/brentley/ecsdemo-nodejs ) | Deploying a Node.js application 
-[Crystal](https://github.com/brentley/ecsdemo-crystal) | Deploying a [Crystal](https://en.wikipedia.org/wiki/Crystal_(programming_language)) application 
+[NGINX](https://github.com/stelligent/mu-demo) | Simple webserver on ECS
+[DynamoDB](https://github.com/stelligent/mu-ref-dynamodb) | Service that uses a private DynamoDB extension
+[SPA](https://github.com/stelligent/mu-ref-spa) | Single-page Application with CloudFront
+[EC2](https://github.com/cplee/hello-ec2) | Deploying VPC, EC2 instances, ALB, and RDS instances without configuring or deploying an application
+[Node.js](https://github.com/brentley/ecsdemo-nodejs ) | Deploying a Node.js application
+[Crystal](https://github.com/brentley/ecsdemo-crystal) | Deploying a [Crystal](https://en.wikipedia.org/wiki/Crystal_(programming_language)) application
 
 # Reference
+
 Refer to the following for complete details on the configuration of `mu.yml` and the cli usage:
 
 * **[Environments](https://github.com/stelligent/mu/wiki/Environments)** - managing VPCs, ECS clusters, container instances and ALBs

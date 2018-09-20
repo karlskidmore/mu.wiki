@@ -1,6 +1,8 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# Installation
+
 To install the latest version to /usr/local/bin:
 
 ```bash
@@ -19,12 +21,12 @@ Of course, if you're appalled at the idea of [curl | bash](https://sysdig.com/bl
 
 To install via Homebrew:
 
-```
+```bash
 brew install stelligent/tap/mu-cli
 ```
 
 To install the latest version from the `develop` branch:
 
-```
+```bash
 brew install mu-cli --devel
 ```

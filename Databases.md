@@ -1,6 +1,8 @@
 <img src="https://github.com/stelligent/mu/wiki/img/mu.png" width="150">
 <br/>
 
+# Databases
+
 A database can be created for each service and then referenced by the service.  The service will have access to the following variables to use as environment variables:
 
 * **DatabaseName** - Name of the database that was created
@@ -10,7 +12,8 @@ A database can be created for each service and then referenced by the service.  
 * **DatabaseMasterPassword** - Password for the master account in RDS
 
 ## Configuration
-```
+
+```yaml
 ---
 service:
 
@@ -41,7 +44,8 @@ service:
 ```
 
 ## Commands
-```
+
+```bash
 # List the databases
 > mu db list
 
@@ -51,5 +55,3 @@ service:
 # Terminate the database
 > mu db terminate <environment> [<service_name>]
 ```
-
-
