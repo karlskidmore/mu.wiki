@@ -16,7 +16,8 @@ Then, you'll need to create and pass the following roles to mu:
 | mu.yml Location | Name | Description | Default Role |
 | ----------------| ---- | ----------- | ------------ |
 | `roles` | `cloudFormation` | Role passed to CloudFormation for environment, service, and database stacks that are created  | [common-iam.yml](https://github.com/stelligent/mu/blob/master/templates/assets/common-iam.yml)
-| `environments[].roles` | `ecsInstance` | IAM role assumed by the ECS container instances.  Not used if the environment provider is `ec2` | [env-iam.yml](https://github.com/stelligent/mu/blob/master/templates/assets/env-iam.yml)
+| `environments[].roles` | `instance` | IAM role assumed by the ECS/EKS container instances.  Not used if the environment provider is `ec2` | [env-iam.yml](https://github.com/stelligent/mu/blob/master/templates/assets/env-iam.yml)
+| `environments[].roles` | `eksService` | IAM role assumed by the EKS.  Not used if the environment provider `ecs` or `ec2` | [env-iam.yml](https://github.com/stelligent/mu/blob/master/templates/assets/env-iam.yml)
 | `service.roles` | `ec2Instance` | IAM role assumed by EC2 instance for your service.  Only used if the environment provider is `ec2` | [service-iam.yml](https://github.com/stelligent/mu/blob/master/templates/assets/service-iam.yml)
 | `service.roles` | `codeDeploy` | Role passed to CodeDeploy service to deploy your application.  Only used if the environment provider is `ec2` | [service-iam.yml](https://github.com/stelligent/mu/blob/master/templates/assets/service-iam.yml)
 | `service.roles` | `ecsService` | Role passed to ECS Service to manage your application in ECS.  Only used if the environment provider is `ecs`| [service-iam.yml](https://github.com/stelligent/mu/blob/master/templates/assets/service-iam.yml)

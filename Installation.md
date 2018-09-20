@@ -20,8 +20,7 @@ Of course, if you're appalled at the idea of [curl | bash](https://sysdig.com/bl
 To install via Homebrew:
 
 ```
-brew tap stelligent/tap
-brew install mu-cli
+brew install stelligent/tap/mu-cli
 ```
 
 To install the latest version from the `develop` branch:
