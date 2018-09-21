@@ -24,9 +24,3 @@ To install via Homebrew:
 ```bash
 brew install stelligent/tap/mu-cli
 ```
-
-To install the latest version from the `develop` branch:
-
-```bash
-brew install mu-cli --devel
-```
