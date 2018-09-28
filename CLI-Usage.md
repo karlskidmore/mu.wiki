@@ -35,6 +35,6 @@ The following args are available on all subcommands:
 # Use a different namespace for your cloudformation stacks (default: "mu")
 > mu -n foo ...
 
-# Validate mu.yaml
-> mu validate
+# Allows the replacement or deletion of Databases Or KMS Keys
+> mu --allow-data-loss
 ```
