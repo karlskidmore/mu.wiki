@@ -34,7 +34,7 @@ rbac:
 If you want to allow additional IAM users to manage the EKS cluster via `kubectl` you need to add the users to the `rbac:` section:
 
 ```
-bac:
+rbac:
 
   ## Give the `alice` IAM user full admin access to all environments
   - role: admin
