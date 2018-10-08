@@ -18,6 +18,7 @@
   * [Traditional Infrastructure](Traditional-Infrastructure)
   * [Validation](Validate)
   * [Stack Policy](Stack-Policy)
+  * [EKS](EKS)
 * [Versions](Versions)
 * [Learning Path Guide](Learning-Path-Guide)
 * [Contributing](https://github.com/stelligent/mu/blob/develop/CONTRIBUTING.md)
