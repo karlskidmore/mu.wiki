@@ -13,7 +13,7 @@ environments:
     provider: eks
 ```
 
-No other changes are required.  An EKS cluster will be created for each environment and your service will now be deployed in its own namespace in an EKS cluster.  The service will be exposed via n NGINX ingress.  If you intend to share your environment with multiple services, you will need to add those service names to the `rbac:` section of the mu.yml file that defines your environments:
+No other changes are required.  An EKS cluster will be created for each environment and your service will now be deployed in its own namespace in an EKS cluster.  The service will be exposed via an NGINX ingress.  If you intend to share your environment with multiple services, you will need to add those service names to the `rbac:` section of the mu.yml file that defines your environments:
 
 ```
 rbac:
