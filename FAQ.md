@@ -48,6 +48,10 @@ Yes!  You can provide CloudFormation in your `mu.yml` to define the VPN.  Check 
 
 Yes!  You can configure your environments to use Fargate inside your `mu.yml`.  Check out the [ecs-fargate](https://github.com/stelligent/mu/tree/develop/examples/ecs-fargate) example to learn more.
 
+## Can I use EKS?
+
+Yes!  You can configure your environments to use EKS inside your `mu.yml`.  Check out the [eks](https://github.com/stelligent/mu/tree/develop/examples/eks) example to learn more.
+
 ## Can I use mu to deploy my app directly to EC2 instances rather than using Docker and ECS?
 
 Yes!  You can configure your environments to use EC2 and CodeDeploy rather than ECS inside your `mu.yml`.  Check out the [ec2-provider](https://github.com/stelligent/mu/tree/develop/examples/ec2-provider) example to learn more.
@@ -57,6 +61,11 @@ Yes!  You can configure your environments to use EC2 and CodeDeploy rather than 
 The `mu-bucket-codepipeline` stack contains an S3 bucket for CodePipeline artifacts.  It is shared by all pipelines that are deployed in a given region for an account.  Therefore, since it is shared, it isn't safe to assume it can be deleted whenever a pipeline is terminated.  Additionally, the bucket is likely not empty which would cause an error when CloudFormation tried to delete it.  Alternatively, the bucket could have a [`DeletionPolicy`](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-attribute-deletionpolicy.html) of `Retain`, but that would cause a conflict the next time pipeline was created and the `mu-bucket-codepipeline` stack was recreated.
 
 Therefore, the best approach was to retain the CloudFormation stack that managed the bucket.  If you would like to delete the stack, then you should first empty the bucket with `aws s3 rm s3://mu-codepipeline-<region>-<account_id> --recursive` and then delete the CloudFormation stack.
+
+## How do I completely purge all of the CloudFormation stacks that mu created?
+
+`*** WARNING *** - this may cause data loss`
+To remove all the CloudFormation stacks that mu created for your pipelines, environments, databases and services in a given namespace, just run `mu purge`.
 
 ## I can't find the command I'm looking for.
 
