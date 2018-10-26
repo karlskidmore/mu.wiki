@@ -53,11 +53,6 @@ environments:
       name: api                     # Name to register in hostedzone for ELB DNS.  (default: environment name)
       certificate: 973c1a2f-8d43... # The identifier of a certificate in ACM.  If defined, will create HTTPS listener in ELB.  (default: none)
 
-    ### Custom tags for the stacks
-    tags:
-        FOO: bar                    # Create a tag with key `FOO` and value `bar`
-        HELLO: world                # Create a tag with key `HELLO` and value `world`
-
     ### Attributes for Service Discovery
     discovery:
       provider: route53              # Which provider to use for service discovery: `route53` is currently the only supported provider (default: route53)
