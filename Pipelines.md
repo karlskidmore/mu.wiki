@@ -53,10 +53,6 @@ service:
 
       kmsKey: arn:aws....                       # The ARN of the KMS key to use for the pipeline
 
-      ### Custom tags for the stacks
-      tags:
-        FOO: bar                    # Create a tag with key `FOO` and value `bar`
-        HELLO: world                # Create a tag with key `HELLO` and value `world`
 ```
 
 ## Commands
