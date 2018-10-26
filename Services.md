@@ -53,10 +53,6 @@ service:
         acpt:  10.0.0.1:3306
         prod: 10.0.100.5:3306
 
-  ### Custom tags for the stacks
-  tags:
-    FOO: bar                    # Create a tag with key `FOO` and value `bar`
-    HELLO: world                # Create a tag with key `HELLO` and value `world`
 ```
 
 ## Commands
