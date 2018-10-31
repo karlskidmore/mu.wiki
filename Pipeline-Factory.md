@@ -58,9 +58,14 @@ Next run `mu catalog up` to setup AWS Service Catalog with the products you have
 # Provisioning with Console
 Pipelines can be provisioned through the AWS Service Catalog console.  
 
+Pick pipeline type:
 <a href="https://github.com/stelligent/mu/wiki/img/catalog-1.png"><img src="https://github.com/stelligent/mu/wiki/img/catalog-1.png" width="500"></a>
-<a href="https://github.com/stelligent/mu/wiki/img/catalog-2.png"><img src="https://github.com/stelligent/mu/wiki/img/catalog-2.png" width="500"></a>
-<a href="https://github.com/stelligent/mu/wiki/img/catalog-3.png"><img src="https://github.com/stelligent/mu/wiki/img/catalog-3.png" width="500"></a>
+
+Choose version:
+<a href="https://github.com/stelligent/mu/wiki/img/catalog-2.png"><img src="https://github.com/stelligent/mu/wiki/img/catalog-2.png" width="800"></a>
+
+Provide details:
+<a href="https://github.com/stelligent/mu/wiki/img/catalog-3.png"><img src="https://github.com/stelligent/mu/wiki/img/catalog-3.png" width="800"></a>
 
 # Provisioning with CLI
 Alternatively, the mu.yml file for a service can be updated to reference the name and version of a specific pipeline template:
