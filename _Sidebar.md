@@ -11,6 +11,7 @@
   * [EKS](EKS)
   * [Databases](Databases)
   * [Pipelines](Pipelines)
+  * [Pipeline Factory](Pipeline-Factory)
   * [Scheduled Tasks](Scheduled-Tasks)
   * [IAM](IAM)
   * [CLI](CLI-Usage)
