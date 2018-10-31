@@ -2,7 +2,7 @@
 <br/>
 
 # Pipeline Factory
-[AWS Service Catalog](https://aws.amazon.com/servicecatalog) can be utilized to offer an teams the ability to create mu pipelines in a self-service manner while still enforcing governance and applying least privilege access.
+[AWS Service Catalog](https://aws.amazon.com/servicecatalog) can be utilized to offer teams the ability to create mu pipelines in a self-service manner while still enforcing governance and applying least privilege access.
 
 # Configuration
 The pipeline factory is first defined as a catalog in a mu.yml file with only one catalog being defined per mu namespace:
@@ -36,7 +36,7 @@ catalog:
         acceptance:
           disabled: true
         production:
-          environment: prod-fargate
+          environment: prod-ec2
 
   - name: spring-boot-pipeline
     description: Spring Boot pipeline 
