@@ -24,7 +24,7 @@ service:
   dockerfile: ./Dockerfile           # The relative path to the Dockerfile to build images (default: ./Dockerfile)
   imageRepository: tutum/hello-world # The repository to push images to and deploy services from.  Leave unset to have mu manage an ECR repository (default: none)
   port: 80                           # The port to expose from the container (default: 8080)
-  protocol: http                     # The protocol for the port exposed from the container (default: http)
+  protocol: HTTP                     # The protocol for the port exposed from the container (default: HTTP)
   healthEndpoint: /health            # The endpoint inside the container to determine if the task is healthy (default: /health)
   cpu: 20                            # The number of CPU units to allocate to each task (default: 10)
   memory: 400                        # The amount of memory in MiB to allocate to each task (default: 300)
