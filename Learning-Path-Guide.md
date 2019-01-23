@@ -4,6 +4,12 @@ This is a guide on how to approach learning [mu](https://getmu.io/).
 If you follow this, you will be a mu master in no time at all!
 For any mu-specific technical questions, check out the [mu wiki](https://github.com/stelligent/mu/wiki).
 
+## Big Picture
+Get an overview of what mu does with this diagram created by [@karlskidmore](https://github.com/karlskidmore):
+
+<a href="https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=mu-e2e#Uhttps%3A%2F%2Fdrive.google.com%2Fa%2Fnektos.com%2Fuc%3Fid%3D1CwqvZoOlcSGFwbxKC2i6P7DlhvJWK4Uc%26export%3Ddownload"><img src="https://github.com/stelligent/mu/wiki/img/mu-e2e.png" width="850"></a>
+
+
 ## The Path to Becoming a mu Master
 
 ## AWS CloudFormation (cfn)
