@@ -48,3 +48,4 @@ service:
 * Create the pipeline: `mu pipeline up`
 * Enter your GitHub Token when prompted (creation of OAuth GitHub token guide [here](https://github.com/stelligent/devops-essentials/wiki/Prerequisites#create-an-oauth-token-in-github))
 * Show the status of the service: `mu svc show`
+* Delete all resources in AWS: `mu purge`
