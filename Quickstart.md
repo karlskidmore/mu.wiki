@@ -48,4 +48,5 @@ service:
 * Create the pipeline: `mu pipeline up`
 * Enter your GitHub Token when prompted (creation of OAuth GitHub token guide [here](https://github.com/stelligent/devops-essentials/wiki/Prerequisites#create-an-oauth-token-in-github))
 * Show the status of the service: `mu svc show`
+* Once the `Acceptance Test` has Succeeded, go to the console URL and provide the manual approval of the production change
 * Delete all resources in AWS: `mu purge`
